@@ -1,0 +1,16 @@
+name: Idea or feedback
+description: Suggest an improvement or tell us what you think.
+labels: [feedback]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: Describe the idea, or what you liked or found confusing.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does it matter to you?
+      description: What are you trying to do?
