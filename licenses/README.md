@@ -7,9 +7,10 @@ none. Identical texts are stored once in [`text/`](text/).
 
 This list is generated from the release sources by `scripts/release/third-party-licenses.py`.
 
-- [Rust crates](#rust-crates) — 1148 components
+- [Rust crates](#rust-crates) — 1159 components
 - [Web packages](#web-packages) — 72 components
-- [Android libraries](#android-libraries) — 25 components
+- [Android libraries](#android-libraries) — 26 components
+- [Geographic data](#geographic-data) — 3 components
 
 ## Rust crates
 
@@ -17,7 +18,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 
 | Component | Version | Licence | Text |
 | --- | --- | --- | --- |
-| [ab_glyph](https://github.com/alexheretic/ab-glyph) | 0.2.32 | Apache-2.0 | [1](text/license-bb28c48e3e07.txt) |
+| [ab_glyph](https://github.com/alexheretic/ab-glyph) | 0.2.33 | Apache-2.0 | [1](text/license-bb28c48e3e07.txt) |
 | [ab_glyph_rasterizer](https://github.com/alexheretic/ab-glyph) | 0.1.10 | Apache-2.0 | [1](text/license-bb28c48e3e07.txt) |
 | [accesskit](https://github.com/AccessKit/accesskit) | 0.24.1 | MIT OR Apache-2.0 | [1](text/spdx-MIT.txt), [2](text/spdx-Apache-2.0.txt) |
 | [accesskit](https://github.com/AccessKit/accesskit) | 0.25.2 | MIT OR Apache-2.0 | [1](text/spdx-MIT.txt), [2](text/spdx-Apache-2.0.txt) |
@@ -192,7 +193,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [cosmic-text](https://github.com/pop-os/cosmic-text) | 0.19.0 | MIT OR Apache-2.0 | [1](text/license-apache-b07ae3da5c43.txt), [2](text/license-mit-95557bafe728.txt) |
 | [cpufeatures](https://github.com/RustCrypto/utils) | 0.2.17 | MIT OR Apache-2.0 | [1](text/license-apache-6aed14a79871.txt), [2](text/license-mit-ae9baa7beea9.txt) |
 | [cpufeatures](https://github.com/RustCrypto/utils) | 0.3.1 | MIT OR Apache-2.0 | [1](text/license-apache-6aed14a79871.txt), [2](text/license-mit-73b9dc2e79c7.txt) |
-| [crc32fast](https://github.com/srijs/rust-crc32fast) | 1.5.5 | MIT OR Apache-2.0 | [1](text/license-apache-a8ad31b1c3f4.txt), [2](text/license-mit-61d383b05b87.txt) |
+| [crc32fast](https://github.com/srijs/rust-crc32fast) | 1.5.6 | MIT OR Apache-2.0 | [1](text/license-apache-a8ad31b1c3f4.txt), [2](text/license-mit-61d383b05b87.txt) |
 | [criterion](https://github.com/criterion-rs/criterion.rs) | 0.8.2 | Apache-2.0 OR MIT | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-4594f18866be.txt) |
 | [criterion-plot](https://github.com/criterion-rs/criterion.rs) | 0.8.2 | Apache-2.0 OR MIT | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-4594f18866be.txt) |
 | [crossbeam-channel](https://github.com/crossbeam-rs/crossbeam) | 0.5.17 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-5734ed989dfc.txt), [3](text/license-third-party-b16db96b93b1.txt) |
@@ -269,9 +270,14 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [fastrand](https://github.com/smol-rs/fastrand) | 2.5.0 | Apache-2.0 OR MIT | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-23f18e03dc49.txt) |
 | [fax](https://github.com/pdf-rs/fax) | 0.2.7 | MIT | [1](text/license-7101390b4c8e.txt) |
 | [fdeflate](https://github.com/image-rs/fdeflate) | 0.3.7 | MIT OR Apache-2.0 | [1](text/license-apache-bb28c48e3e07.txt), [2](text/license-mit-c77a4cf9da72.txt) |
+| [fearless_simd](https://github.com/linebender/fearless_simd) | 1.3.0 | Apache-2.0 OR MIT | [1](text/license-apache-bb28c48e3e07.txt), [2](text/license-mit-23c23145f6ea.txt) |
 | [fiat-crypto](https://github.com/mit-plv/fiat-crypto) | 0.3.0 | MIT OR Apache-2.0 OR BSD-1-Clause | [1](text/copyright-6c935d087a29.txt), [2](text/license-apache-9eacbcb81be6.txt), [3](text/license-bsd-1-0c1240e29b4a.txt), [4](text/license-mit-0034712d5e97.txt) |
 | [field-offset](https://github.com/Diggsey/rust-field-offset) | 0.3.6 | MIT OR Apache-2.0 | [1](text/license-apache-bb28c48e3e07.txt), [2](text/license-mit-9dd44491b4cf.txt) |
 | [filedescriptor](https://github.com/wezterm/wezterm) | 0.8.3 | MIT | [1](text/license-191c46fcf520.txt) |
+| [filtra](https://github.com/LaurenzV/filtra) | 0.1.1 | Apache-2.0 OR MIT | [1](text/license-apache-bb28c48e3e07.txt), [2](text/license-mit-0a5015477f04.txt) |
+| [filtra_core](https://github.com/LaurenzV/filtra) | 0.1.1 | Apache-2.0 OR MIT | [1](text/license-apache-bb28c48e3e07.txt), [2](text/license-mit-0a5015477f04.txt) |
+| [filtra_kernels](https://github.com/LaurenzV/filtra) | 0.1.1 | Apache-2.0 OR MIT | [1](text/license-apache-bb28c48e3e07.txt), [2](text/license-mit-0a5015477f04.txt) |
+| [filtra_types](https://github.com/LaurenzV/filtra) | 0.1.1 | Apache-2.0 OR MIT | [1](text/license-apache-bb28c48e3e07.txt), [2](text/license-mit-0a5015477f04.txt) |
 | [fixedbitset](https://github.com/petgraph/fixedbitset) | 0.5.9 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-ce592787ff23.txt) |
 | [flate2](https://github.com/rust-lang/flate2-rs) | 1.1.11 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-025436edff4c.txt) |
 | [float-cmp](https://github.com/mikedilger/float-cmp) | 0.9.0 | MIT | [1](text/license-40be1e77825d.txt) |
@@ -376,6 +382,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [h2](https://github.com/hyperium/h2) | 0.4.20 | MIT | [1](text/license-b21623012e6c.txt) |
 | [half](https://github.com/VoidStarKat/half-rs) | 2.7.1 | MIT OR Apache-2.0 | [1](text/license-apache-bb28c48e3e07.txt), [2](text/license-mit-508a77d2e7b5.txt) |
 | [harfrust](https://github.com/harfbuzz/harfrust) | 0.12.0 | MIT | [1](text/license-3a7c3f0b887a.txt) |
+| [harfrust](https://github.com/harfbuzz/harfrust) | 0.16.2 | MIT | [1](text/license-3a7c3f0b887a.txt), [2](text/license-unicode-e7a93b009565.txt) |
 | [harfrust](https://github.com/harfbuzz/harfrust) | 0.5.2 | MIT | [1](text/spdx-MIT.txt) |
 | [hash32](https://github.com/japaric/hash32) | 0.3.1 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-c986bcdb8310.txt) |
 | [hashbrown](https://github.com/rust-lang/hashbrown) | 0.14.5 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-ff8f68cb076c.txt) |
@@ -401,7 +408,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [httparse](https://github.com/seanmonstar/httparse) | 1.10.1 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-1626f2c950ce.txt) |
 | [httpdate](https://github.com/pyfisch/httpdate) | 1.0.3 | MIT OR Apache-2.0 | [1](text/license-apache-4d10fe5f3aa1.txt), [2](text/license-mit-934887691e05.txt) |
 | [hybrid-array](https://github.com/RustCrypto/hybrid-array) | 0.4.15 | MIT OR Apache-2.0 | [1](text/license-apache-6aed14a79871.txt), [2](text/license-mit-70c9d40f1f95.txt) |
-| [hyper](https://github.com/hyperium/hyper) | 1.12.0 | MIT | [1](text/license-2d0189041449.txt) |
+| [hyper](https://github.com/hyperium/hyper) | 1.13.0 | MIT | [1](text/license-2d0189041449.txt) |
 | [hyper-rustls](https://github.com/rustls/hyper-rustls) | 0.27.10 | Apache-2.0 OR ISC OR MIT | [1](text/license-apache-143368af9701.txt), [2](text/license-isc-7cfafc877ecc.txt), [3](text/license-mit-709e3175b421.txt) |
 | [hyper-util](https://github.com/hyperium/hyper-util) | 0.1.21 | MIT | [1](text/license-9e0a97848ea5.txt) |
 | [iana-time-zone](https://github.com/strawlab/iana-time-zone) | 0.1.65 | MIT OR Apache-2.0 | [1](text/license-apache-fd45b9dd6fed.txt), [2](text/license-mit-da28ccc6b158.txt) |
@@ -469,7 +476,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [kqueue](https://gitlab.com/rust-kqueue/rust-kqueue) | 1.2.1 | MIT | [1](text/license-9dc753584186.txt) |
 | [kqueue-sys](https://gitlab.com/rust-kqueue/rust-kqueue-sys) | 1.1.2 | MIT | [1](text/license-9dc753584186.txt) |
 | [krilla](https://github.com/LaurenzV/krilla) | 0.8.2 | MIT OR Apache-2.0 | [1](text/spdx-MIT.txt), [2](text/spdx-Apache-2.0.txt) |
-| [krilla-svg](https://github.com/LaurenzV/krilla) | 0.8.1 | MIT OR Apache-2.0 | [1](text/spdx-MIT.txt), [2](text/spdx-Apache-2.0.txt) |
+| [krilla-svg](https://github.com/LaurenzV/krilla) | 0.8.1 | MIT OR Apache-2.0 | [1](text/license-apache-50e6751797c5.txt), [2](text/license-mit-6ca55b1b7779.txt), [3](text/notice-6c9b0669daae.txt) |
 | [ksni](https://github.com/iovxw/ksni) | 0.3.7 | Unlicense | [1](text/unlicense-7e12e5df4bae.txt) |
 | [kurbo](https://github.com/linebender/kurbo) | 0.13.1 | Apache-2.0 OR MIT | [1](text/license-apache-50e6751797c5.txt), [2](text/license-mit-23c23145f6ea.txt) |
 | [lazy_static](https://github.com/rust-lang-nursery/lazy-static.rs) | 1.5.1 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-23f18e03dc49.txt) |
@@ -618,7 +625,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [ordered-float](https://github.com/reem/rust-ordered-float) | 5.5.1 | MIT | [1](text/license-mit-f7715d38a3fa.txt) |
 | [ordered-stream](https://github.com/danieldg/ordered-stream) | 0.2.0 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-23f18e03dc49.txt) |
 | [os_pipe](https://github.com/oconnor663/os_pipe.rs) | 1.2.3 | MIT | [1](text/license-8f71659370c5.txt) |
-| [owned_ttf_parser](https://github.com/alexheretic/owned-ttf-parser) | 0.25.1 | Apache-2.0 | [1](text/license-bb28c48e3e07.txt) |
+| [owned_ttf_parser](https://github.com/alexheretic/owned-ttf-parser) | 0.25.3 | Apache-2.0 | [1](text/license-bb28c48e3e07.txt) |
 | [page_size](https://github.com/Elzair/page_size_rs) | 0.6.0 | MIT/Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-6485b8ed310d.txt) |
 | [pango](https://github.com/gtk-rs/gtk-rs-core) | 0.22.9 | MIT | [1](text/copyright-dae402989de6.txt), [2](text/license-f9c4c77baa38.txt) |
 | [pango-sys](https://github.com/gtk-rs/gtk-rs-core) | 0.22.11 | MIT | [1](text/license-f9c4c77baa38.txt) |
@@ -687,6 +694,8 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [profiling-procmacros](https://github.com/aclysma/profiling) | 1.0.18 | MIT OR Apache-2.0 | [1](text/spdx-MIT.txt), [2](text/spdx-Apache-2.0.txt) |
 | [proptest](https://github.com/proptest-rs/proptest) | 1.12.0 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-d8e0806926ce.txt) |
 | [proptest-macro](https://github.com/proptest-rs/proptest) | 0.6.0 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-d8e0806926ce.txt) |
+| [prost](https://github.com/tokio-rs/prost) | 0.14.6 | Apache-2.0 | [1](text/license-143368af9701.txt) |
+| [prost-derive](https://github.com/tokio-rs/prost) | 0.14.6 | Apache-2.0 | [1](text/license-143368af9701.txt) |
 | [pulldown-cmark](https://github.com/raphlinus/pulldown-cmark) | 0.13.6 | MIT | [1](text/license-c4f10f55904b.txt) |
 | [pxfm](https://github.com/awxkee/pxfm) | 0.1.30 | BSD-3-Clause OR Apache-2.0 | [1](text/license-apache-eefdaaf8f4ef.txt), [2](text/license-4b6c5ac5c550.txt) |
 | [qoi](https://github.com/aldanor/qoi-rust) | 0.4.1 | MIT/Apache-2.0 | [1](text/license-apache-af975c9737b3.txt), [2](text/license-mit-45adbcb6d50e.txt) |
@@ -732,6 +741,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [read-fonts](https://github.com/googlefonts/fontations) | 0.37.0 | MIT OR Apache-2.0 | [1](text/license-apache-021661359aa1.txt), [2](text/license-mit-8a62fa27ffdc.txt) |
 | [read-fonts](https://github.com/googlefonts/fontations) | 0.39.2 | MIT OR Apache-2.0 | [1](text/license-apache-021661359aa1.txt), [2](text/license-mit-8a62fa27ffdc.txt) |
 | [read-fonts](https://github.com/googlefonts/fontations) | 0.41.0 | MIT OR Apache-2.0 | [1](text/license-apache-eba684204073.txt), [2](text/license-mit-7b4c9a3946df.txt) |
+| [read-fonts](https://github.com/googlefonts/fontations) | 0.47.0 | MIT OR Apache-2.0 | [1](text/license-apache-eba684204073.txt), [2](text/license-mit-7b4c9a3946df.txt) |
 | [redox_syscall](https://gitlab.redox-os.org/redox-os/syscall) | 0.5.18 | MIT | [1](text/license-efcfee7981ff.txt) |
 | [redox_users](https://gitlab.redox-os.org/redox-os/users) | 0.4.6 | MIT | [1](text/license-e4374ca982ab.txt) |
 | [redox_users](https://gitlab.redox-os.org/redox-os/users) | 0.5.3 | MIT | [1](text/license-e4374ca982ab.txt) |
@@ -745,8 +755,8 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [reloadable-state](https://github.com/MOZGIII/rustls-cert-utils) | 0.1.0 | MIT | [1](text/spdx-MIT.txt) |
 | [renderdoc-sys](https://github.com/ebkalderon/renderdoc-rs) | 1.1.0 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-24b2f2eff5a7.txt) |
 | [reqwest](https://github.com/seanmonstar/reqwest) | 0.13.5 | MIT OR Apache-2.0 | [1](text/license-apache-2ffc690bebe1.txt), [2](text/license-mit-917c0fe02296.txt) |
-| [resvg](https://github.com/linebender/resvg) | 0.47.0 | Apache-2.0 OR MIT | [1](text/license-apache-bb28c48e3e07.txt), [2](text/license-mit-f5d934dc281b.txt) |
 | [resvg](https://github.com/linebender/resvg) | 0.49.0 | Apache-2.0 OR MIT | [1](text/license-apache-bb28c48e3e07.txt), [2](text/license-mit-f5d934dc281b.txt) |
+| [resvg](https://github.com/linebender/resvg) | 0.51.0 | Apache-2.0 OR MIT | [1](text/license-apache-bb28c48e3e07.txt), [2](text/license-mit-f5d934dc281b.txt) |
 | [rfd](https://github.com/PolyMeilex/rfd) | 0.18.0 | MIT | [1](text/license-65fc947f4bac.txt) |
 | [rgb](https://github.com/kornelski/rust-rgb) | 0.8.53 | MIT | [1](text/license-457b464bc0fb.txt) |
 | [ring](https://github.com/briansmith/ring) | 0.17.14 | Apache-2.0 AND ISC | [1](text/license-b3d734001a94.txt), [2](text/license-boringssl-0d872bb68596.txt), [3](text/license-other-bits-f025ccfb7dfb.txt) |
@@ -797,11 +807,11 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [self_cell](https://github.com/Voultapher/self_cell) | 1.3.0 | Apache-2.0 OR GPL-2.0-only | [1](text/license-apache-50e6751797c5.txt), [2](text/license-gplv2-b90ed8150a6d.txt) |
 | [semver](https://github.com/dtolnay/semver) | 1.0.28 | MIT OR Apache-2.0 | [1](text/license-apache-b30df9a48463.txt), [2](text/license-mit-23f18e03dc49.txt) |
 | [send_wrapper](https://github.com/thk1/send_wrapper) | 0.6.0 | MIT/Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-23f18e03dc49.txt) |
-| [serde](https://github.com/serde-rs/serde) | 1.0.229 | MIT OR Apache-2.0 | [1](text/license-apache-b30df9a48463.txt), [2](text/license-mit-23f18e03dc49.txt) |
+| [serde](https://github.com/serde-rs/serde) | 1.0.230 | MIT OR Apache-2.0 | [1](text/license-apache-b30df9a48463.txt), [2](text/license-mit-23f18e03dc49.txt) |
 | [serde-saphyr](https://github.com/bourumir-wyngs/serde-saphyr) | 1.3.0 | MIT OR Apache-2.0 | [1](text/license-apache-b30df9a48463.txt), [2](text/license-mit-23f18e03dc49.txt) |
 | [serde_bytes](https://github.com/serde-rs/bytes) | 0.11.19 | MIT OR Apache-2.0 | [1](text/license-apache-b30df9a48463.txt), [2](text/license-mit-23f18e03dc49.txt) |
-| [serde_core](https://github.com/serde-rs/serde) | 1.0.229 | MIT OR Apache-2.0 | [1](text/license-apache-b30df9a48463.txt), [2](text/license-mit-23f18e03dc49.txt) |
-| [serde_derive](https://github.com/serde-rs/serde) | 1.0.229 | MIT OR Apache-2.0 | [1](text/license-apache-b30df9a48463.txt), [2](text/license-mit-23f18e03dc49.txt) |
+| [serde_core](https://github.com/serde-rs/serde) | 1.0.230 | MIT OR Apache-2.0 | [1](text/license-apache-b30df9a48463.txt), [2](text/license-mit-23f18e03dc49.txt) |
+| [serde_derive](https://github.com/serde-rs/serde) | 1.0.230 | MIT OR Apache-2.0 | [1](text/license-apache-b30df9a48463.txt), [2](text/license-mit-23f18e03dc49.txt) |
 | [serde_derive_internals](https://github.com/serde-rs/serde) | 0.30.0 | MIT OR Apache-2.0 | [1](text/license-apache-b30df9a48463.txt), [2](text/license-mit-23f18e03dc49.txt) |
 | [serde_json](https://github.com/serde-rs/json) | 1.0.157 | MIT OR Apache-2.0 | [1](text/license-apache-b30df9a48463.txt), [2](text/license-mit-23f18e03dc49.txt) |
 | [serde_path_to_error](https://github.com/dtolnay/path-to-error) | 0.1.20 | MIT OR Apache-2.0 | [1](text/license-apache-b30df9a48463.txt), [2](text/license-mit-23f18e03dc49.txt) |
@@ -814,7 +824,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [sha1](https://github.com/RustCrypto/hashes) | 0.11.0 | MIT OR Apache-2.0 | [1](text/license-apache-6aed14a79871.txt), [2](text/license-mit-831e0f43ad0b.txt) |
 | [sha1_smol](https://github.com/mitsuhiko/sha1-smol) | 1.0.1 | BSD-3-Clause | [1](text/license-282a21b07104.txt) |
 | [sha2](https://github.com/RustCrypto/hashes) | 0.10.9 | MIT OR Apache-2.0 | [1](text/license-apache-6aed14a79871.txt), [2](text/license-mit-b4eb00df6e2a.txt) |
-| [sha2](https://github.com/RustCrypto/hashes) | 0.11.1 | MIT OR Apache-2.0 | [1](text/license-apache-6aed14a79871.txt), [2](text/license-mit-831e0f43ad0b.txt) |
+| [sha2](https://github.com/RustCrypto/hashes) | 0.11.3 | MIT OR Apache-2.0 | [1](text/license-apache-6aed14a79871.txt), [2](text/license-mit-831e0f43ad0b.txt) |
 | [sha3](https://github.com/RustCrypto/hashes) | 0.12.0 | MIT OR Apache-2.0 | [1](text/license-apache-6aed14a79871.txt), [2](text/license-mit-6462612d92b8.txt) |
 | [shake](https://github.com/RustCrypto/XOFs) | 0.1.0 | MIT OR Apache-2.0 | [1](text/license-apache-6aed14a79871.txt), [2](text/license-mit-083cb05a34eb.txt) |
 | [sharded-slab](https://github.com/hawkw/sharded-slab) | 0.1.7 | MIT | [1](text/license-eafbfa606bc0.txt) |
@@ -832,6 +842,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [skrifa](https://github.com/googlefonts/fontations) | 0.40.0 | MIT OR Apache-2.0 | [1](text/license-apache-021661359aa1.txt), [2](text/license-mit-8a62fa27ffdc.txt) |
 | [skrifa](https://github.com/googlefonts/fontations) | 0.42.1 | MIT OR Apache-2.0 | [1](text/license-apache-021661359aa1.txt), [2](text/license-mit-8a62fa27ffdc.txt) |
 | [skrifa](https://github.com/googlefonts/fontations) | 0.44.0 | MIT OR Apache-2.0 | [1](text/license-apache-eba684204073.txt), [2](text/license-mit-7b4c9a3946df.txt) |
+| [skrifa](https://github.com/googlefonts/fontations) | 0.50.0 | MIT OR Apache-2.0 | [1](text/license-apache-eba684204073.txt), [2](text/license-mit-7b4c9a3946df.txt) |
 | [slab](https://github.com/tokio-rs/slab) | 0.4.12 | MIT | [1](text/license-8ce0830173fd.txt) |
 | [slotmap](https://github.com/orlp/slotmap) | 1.1.1 | Zlib | [1](text/license-6cec81441b2a.txt) |
 | [smallvec](https://github.com/smallvec/smallvec) | 1.16.6 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-0b28172679e0.txt) |
@@ -937,7 +948,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [tungstenite](https://github.com/snapview/tungstenite-rs) | 0.30.0 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-7fea0ee51a4c.txt) |
 | [turboshake](https://github.com/RustCrypto/XOFs) | 0.7.1 | MIT OR Apache-2.0 | [1](text/license-apache-6aed14a79871.txt), [2](text/license-mit-083cb05a34eb.txt) |
 | [two-face](https://github.com/CosmicHorrorDev/two-face) | 0.4.5 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-aa1a80992095.txt) |
-| [two-face](https://codeberg.org/CosmicHarper/two-face) | 0.5.2+bat-0.26.1 | MIT OR Apache-2.0 | [1](text/license-apache-bd93cfebda55.txt), [2](text/license-mit-7206e5cec386.txt) |
+| [two-face](https://codeberg.org/CosmicHarper/two-face) | 0.5.3+bat-0.27.0 | MIT OR Apache-2.0 | [1](text/license-apache-bd93cfebda55.txt), [2](text/license-mit-7206e5cec386.txt) |
 | [typenum](https://github.com/paholg/typenum) | 1.20.1 | MIT OR Apache-2.0 | [1](text/license-36bb253818ac.txt), [2](text/license-apache-adb48f9ee5be.txt), [3](text/license-mit-a825bd853ab7.txt) |
 | [uds_windows](https://github.com/haraldh/rust_uds_windows) | 1.2.1 | MIT | [1](text/license-09c990d042f0.txt) |
 | [unarray](https://github.com/cameron1024/unarray) | 0.1.4 | MIT OR Apache-2.0 | [1](text/license-apache-50e6751797c5.txt), [2](text/license-mit-002c2696d92b.txt) |
@@ -968,8 +979,8 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [universal-hash](https://github.com/RustCrypto/traits) | 0.6.1 | MIT OR Apache-2.0 | [1](text/license-apache-6aed14a79871.txt), [2](text/license-mit-efa52eb70a77.txt) |
 | [untrusted](https://github.com/briansmith/untrusted) | 0.9.0 | ISC | [1](text/license-7abd9b6960dc.txt) |
 | [url](https://github.com/servo/rust-url) | 2.5.9 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-b38f11f60967.txt) |
-| [usvg](https://github.com/linebender/resvg) | 0.47.0 | Apache-2.0 OR MIT | [1](text/license-apache-bb28c48e3e07.txt), [2](text/license-mit-f5d934dc281b.txt) |
 | [usvg](https://github.com/linebender/resvg) | 0.49.0 | Apache-2.0 OR MIT | [1](text/license-apache-bb28c48e3e07.txt), [2](text/license-mit-f5d934dc281b.txt) |
+| [usvg](https://github.com/linebender/resvg) | 0.51.0 | Apache-2.0 OR MIT | [1](text/license-apache-bb28c48e3e07.txt), [2](text/license-mit-f5d934dc281b.txt) |
 | [utf-8](https://github.com/SimonSapin/rust-utf8) | 0.7.6 | MIT OR Apache-2.0 | [1](text/license-apache-b30df9a48463.txt), [2](text/license-mit-23f18e03dc49.txt) |
 | [utf8_iter](https://github.com/hsivonen/utf8_iter) | 1.1.0 | Apache-2.0 OR MIT | [1](text/copyright-c30152c94a6d.txt), [2](text/license-apache-50e6751797c5.txt), [3](text/license-mit-3fa4ca83dcc9.txt) |
 | [utf8parse](https://github.com/alacritty/vte) | 0.2.2 | Apache-2.0 OR MIT | [1](text/license-apache-b30df9a48463.txt), [2](text/license-mit-e4c9b06fa850.txt) |
@@ -1006,6 +1017,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [wayland-sys](https://github.com/smithay/wayland-rs) | 0.31.11 | MIT | [1](text/license-1cb6f4dee8c6.txt) |
 | [web-sys](https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/web-sys) | 0.3.107 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-378f5840b258.txt) |
 | [web-time](https://github.com/daxpedda/web-time) | 1.1.0 | MIT OR Apache-2.0 | [1](text/license-apache-485215d5d940.txt), [2](text/license-mit-f428305bbf2e.txt) |
+| [webp-lossy](https://github.com/AlakazamLabs/webp) | 0.2.0 | MIT OR Apache-2.0 | [1](text/license-apache-b30df9a48463.txt), [2](text/license-mit-296b96f08031.txt) |
 | [webpki-root-certs](https://github.com/rustls/webpki-roots) | 1.0.12 | CDLA-Permissive-2.0 | [1](text/license-e271993808fe.txt) |
 | [webpki-roots](https://github.com/rustls/webpki-roots) | 0.26.11 | CDLA-Permissive-2.0 | [1](text/license-e271993808fe.txt) |
 | [webpki-roots](https://github.com/rustls/webpki-roots) | 1.0.12 | CDLA-Permissive-2.0 | [1](text/license-e271993808fe.txt) |
@@ -1228,7 +1240,7 @@ Bundled into the web client and the editor used inside the apps.
 | [argparse](https://github.com/nodeca/argparse) | 3.0.4 | PSF-2.0 | [1](text/license-ab745c5061d1.txt) |
 | [commander](https://github.com/tj/commander.js) | 15.1.0 | MIT | [1](text/license-04512a63dce4.txt) |
 | [crelt](https://code.haverbeke.berlin/marijn/crelt) | 1.0.7 | MIT | [1](text/license-23852ebf6aef.txt) |
-| [dompurify](https://github.com/cure53/DOMPurify) | 3.5.0 | (MPL-2.0 OR Apache-2.0) | [1](text/license-50e6751797c5.txt), [2](text/license-mpl-1f256ecad192.txt) |
+| [dompurify](https://github.com/cure53/DOMPurify) | 3.5.1 | (MPL-2.0 OR Apache-2.0) | [1](text/license-50e6751797c5.txt), [2](text/license-mpl-1f256ecad192.txt) |
 | [entities](https://github.com/fb55/entities) | 8.1.0 | BSD-2-Clause | [1](text/license-cb992345949c.txt) |
 | [highlight.js](https://github.com/highlightjs/highlight.js) | 11.12.0 | BSD-3-Clause | [1](text/license-6c081431591d.txt) |
 | [katex](https://github.com/KaTeX/KaTeX) | 0.19.1 | MIT | [1](text/license-766ccc1f306c.txt) |
@@ -1252,17 +1264,17 @@ Packaged into the Android app.
 | Component | Version | Licence | Text |
 | --- | --- | --- | --- |
 | [androidx.activity:activity-compose](https://maven.google.com/web/index.html#androidx.activity:activity-compose) | 1.13.0 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
-| [androidx.biometric:biometric](https://maven.google.com/web/index.html#androidx.biometric:biometric) | 1.1.0 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
+| [androidx.biometric:biometric](https://maven.google.com/web/index.html#androidx.biometric:biometric) | 1.4.0 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
 | [androidx.browser:browser](https://maven.google.com/web/index.html#androidx.browser:browser) | 1.10.0 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
 | [androidx.camera:camera-camera2](https://maven.google.com/web/index.html#androidx.camera:camera-camera2) | 1.7.0 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
 | [androidx.camera:camera-lifecycle](https://maven.google.com/web/index.html#androidx.camera:camera-lifecycle) | 1.7.0 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
 | [androidx.camera:camera-view](https://maven.google.com/web/index.html#androidx.camera:camera-view) | 1.7.0 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
-| [androidx.compose.foundation:foundation](https://maven.google.com/web/index.html#androidx.compose.foundation:foundation) | BOM 2026.11.01 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
-| [androidx.compose.material3:material3](https://maven.google.com/web/index.html#androidx.compose.material3:material3) | BOM 2026.11.01 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
+| [androidx.compose.foundation:foundation](https://maven.google.com/web/index.html#androidx.compose.foundation:foundation) | BOM 2026.12.00 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
+| [androidx.compose.material3:material3](https://maven.google.com/web/index.html#androidx.compose.material3:material3) | BOM 2026.12.00 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
 | [androidx.compose.material:material-icons-extended](https://maven.google.com/web/index.html#androidx.compose.material:material-icons-extended) | 1.7.8 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
-| [androidx.compose.ui:ui](https://maven.google.com/web/index.html#androidx.compose.ui:ui) | BOM 2026.11.01 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
-| [androidx.compose.ui:ui-tooling-preview](https://maven.google.com/web/index.html#androidx.compose.ui:ui-tooling-preview) | BOM 2026.11.01 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
-| [androidx.compose:compose-bom](https://maven.google.com/web/index.html#androidx.compose:compose-bom) | 2026.11.01 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
+| [androidx.compose.ui:ui](https://maven.google.com/web/index.html#androidx.compose.ui:ui) | BOM 2026.12.00 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
+| [androidx.compose.ui:ui-tooling-preview](https://maven.google.com/web/index.html#androidx.compose.ui:ui-tooling-preview) | BOM 2026.12.00 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
+| [androidx.compose:compose-bom](https://maven.google.com/web/index.html#androidx.compose:compose-bom) | 2026.12.00 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
 | [androidx.core:core-ktx](https://maven.google.com/web/index.html#androidx.core:core-ktx) | 1.19.1 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
 | [androidx.core:core-splashscreen](https://maven.google.com/web/index.html#androidx.core:core-splashscreen) | 1.2.0 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
 | [androidx.datastore:datastore-preferences](https://maven.google.com/web/index.html#androidx.datastore:datastore-preferences) | 1.3.0 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
@@ -1273,6 +1285,19 @@ Packaged into the Android app.
 | [androidx.webkit:webkit](https://maven.google.com/web/index.html#androidx.webkit:webkit) | 1.18.0 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
 | [androidx.work:work-runtime-ktx](https://maven.google.com/web/index.html#androidx.work:work-runtime-ktx) | 2.12.0 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
 | [com.google.zxing:core](https://central.sonatype.com/artifact/com.google.zxing/core) | 3.5.4 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
+| [com.squareup.okhttp3:okhttp](https://central.sonatype.com/artifact/com.squareup.okhttp3/okhttp) | 5.5.1 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
 | [net.java.dev.jna:jna](https://central.sonatype.com/artifact/net.java.dev.jna/jna) | 5.19.1 | Apache-2.0 OR LGPL-2.1-or-later | [1](text/spdx-Apache-2.0.txt) |
 | [org.jetbrains.kotlinx:kotlinx-coroutines-android](https://central.sonatype.com/artifact/org.jetbrains.kotlinx/kotlinx-coroutines-android) | 1.11.0 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
 | [org.jetbrains.kotlinx:kotlinx-serialization-json](https://central.sonatype.com/artifact/org.jetbrains.kotlinx/kotlinx-serialization-json) | 1.13.0 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
+
+## Geographic data
+
+Offline photo place names are adapted from [GeoNames](https://www.geonames.org/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Notes selects city, region and country names and rounds coordinates to build a compact search index.
+
+Optional map tiles: [OpenFreeMap](https://openfreemap.org/) [© OpenMapTiles](https://openmaptiles.org/) Data from [OpenStreetMap](https://www.openstreetmap.org/copyright).
+
+| Component | Version | Licence | Text |
+| --- | --- | --- | --- |
+| [GeoNames](https://download.geonames.org/export/dump/) | cities15000, admin1CodesASCII, countryInfo | CC-BY-4.0 | [1](text/spdx-CC-BY-4.0.txt) |
+| [OpenMapTiles](https://openmaptiles.org/) | Vector tile schema | CC-BY-4.0 | [1](text/spdx-CC-BY-4.0.txt) |
+| [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) | Map data | ODbL-1.0 | [1](text/spdx-ODbL-1.0.txt) |
