@@ -7,7 +7,7 @@ none. Identical texts are stored once in [`text/`](text/).
 
 This list is generated from the release sources by `scripts/release/third-party-licenses.py`.
 
-- [Rust crates](#rust-crates) — 1159 components
+- [Rust crates](#rust-crates) — 1172 components
 - [Web packages](#web-packages) — 72 components
 - [Android libraries](#android-libraries) — 26 components
 - [Geographic data](#geographic-data) — 3 components
@@ -151,7 +151,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [cfg-if](https://github.com/rust-lang/cfg-if) | 1.0.5 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-378f5840b258.txt) |
 | [chacha20](https://github.com/RustCrypto/stream-ciphers) | 0.10.2 | MIT OR Apache-2.0 | [1](text/license-apache-6aed14a79871.txt), [2](text/license-mit-b8c6939380a4.txt) |
 | [chacha20poly1305](https://github.com/RustCrypto/AEADs) | 0.11.0 | Apache-2.0 OR MIT | [1](text/license-apache-6aed14a79871.txt), [2](text/license-mit-b8c6939380a4.txt) |
-| [chrono](https://github.com/chronotope/chrono) | 0.4.45 | MIT OR Apache-2.0 | [1](text/license-2200505ceae3.txt) |
+| [chrono](https://github.com/chronotope/chrono) | 0.4.46 | MIT OR Apache-2.0 | [1](text/license-2200505ceae3.txt) |
 | [ciborium](https://github.com/enarx/ciborium) | 0.2.2 | Apache-2.0 | [1](text/license-50e6751797c5.txt) |
 | [ciborium-io](https://github.com/enarx/ciborium) | 0.2.2 | Apache-2.0 | [1](text/license-50e6751797c5.txt) |
 | [ciborium-ll](https://github.com/enarx/ciborium) | 0.2.2 | Apache-2.0 | [1](text/license-50e6751797c5.txt) |
@@ -410,7 +410,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [hybrid-array](https://github.com/RustCrypto/hybrid-array) | 0.4.15 | MIT OR Apache-2.0 | [1](text/license-apache-6aed14a79871.txt), [2](text/license-mit-70c9d40f1f95.txt) |
 | [hyper](https://github.com/hyperium/hyper) | 1.13.0 | MIT | [1](text/license-2d0189041449.txt) |
 | [hyper-rustls](https://github.com/rustls/hyper-rustls) | 0.27.10 | Apache-2.0 OR ISC OR MIT | [1](text/license-apache-143368af9701.txt), [2](text/license-isc-7cfafc877ecc.txt), [3](text/license-mit-709e3175b421.txt) |
-| [hyper-util](https://github.com/hyperium/hyper-util) | 0.1.21 | MIT | [1](text/license-9e0a97848ea5.txt) |
+| [hyper-util](https://github.com/hyperium/hyper-util) | 0.1.22 | MIT | [1](text/license-9e0a97848ea5.txt) |
 | [iana-time-zone](https://github.com/strawlab/iana-time-zone) | 0.1.65 | MIT OR Apache-2.0 | [1](text/license-apache-fd45b9dd6fed.txt), [2](text/license-mit-da28ccc6b158.txt) |
 | [iana-time-zone-haiku](https://github.com/strawlab/iana-time-zone) | 0.1.2 | MIT OR Apache-2.0 | [1](text/license-apache-fd45b9dd6fed.txt), [2](text/license-mit-da28ccc6b158.txt) |
 | [icu_collections](https://github.com/unicode-org/icu4x) | 2.4.0 | Unicode-3.0 | [1](text/license-f367c1b8e1aa.txt) |
@@ -1038,36 +1038,47 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [winapi-i686-pc-windows-gnu](https://github.com/retep998/winapi-rs) | 0.4.0 | MIT/Apache-2.0 | [1](text/spdx-MIT.txt), [2](text/spdx-Apache-2.0.txt) |
 | [winapi-util](https://github.com/BurntSushi/winapi-util) | 0.1.11 | Unlicense OR MIT | [1](text/copying-01c266bced4a.txt), [2](text/license-mit-cb3c929a05e6.txt), [3](text/unlicense-7e12e5df4bae.txt) |
 | [winapi-x86_64-pc-windows-gnu](https://github.com/retep998/winapi-rs) | 0.4.0 | MIT/Apache-2.0 | [1](text/spdx-MIT.txt), [2](text/spdx-Apache-2.0.txt) |
+| [windows](https://github.com/microsoft/windows-rs) | 0.101.0 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows](https://github.com/microsoft/windows-rs) | 0.57.0 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows](https://github.com/microsoft/windows-rs) | 0.61.3 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows](https://github.com/microsoft/windows-rs) | 0.62.2 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-capture](https://github.com/NiiightmareXD/windows-capture) | 1.5.0 | MIT | [1](text/licence-ee09cf4f5e85.txt) |
+| [windows-collections](https://github.com/microsoft/windows-rs) | 0.101.0 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-collections](https://github.com/microsoft/windows-rs) | 0.2.0 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-collections](https://github.com/microsoft/windows-rs) | 0.3.2 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-core](https://github.com/microsoft/windows-rs) | 0.100.0 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
+| [windows-core](https://github.com/microsoft/windows-rs) | 0.101.0 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-core](https://github.com/microsoft/windows-rs) | 0.57.0 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-core](https://github.com/microsoft/windows-rs) | 0.61.2 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-core](https://github.com/microsoft/windows-rs) | 0.62.2 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
+| [windows-future](https://github.com/microsoft/windows-rs) | 0.101.0 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-future](https://github.com/microsoft/windows-rs) | 0.2.1 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-future](https://github.com/microsoft/windows-rs) | 0.3.2 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-implement](https://github.com/microsoft/windows-rs) | 0.100.0 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
+| [windows-implement](https://github.com/microsoft/windows-rs) | 0.101.0 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-implement](https://github.com/microsoft/windows-rs) | 0.57.0 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-implement](https://github.com/microsoft/windows-rs) | 0.60.2 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-interface](https://github.com/microsoft/windows-rs) | 0.100.0 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
+| [windows-interface](https://github.com/microsoft/windows-rs) | 0.101.0 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-interface](https://github.com/microsoft/windows-rs) | 0.57.0 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-interface](https://github.com/microsoft/windows-rs) | 0.59.3 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-link](https://github.com/microsoft/windows-rs) | 0.1.3 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-link](https://github.com/microsoft/windows-rs) | 0.100.0 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
+| [windows-link](https://github.com/microsoft/windows-rs) | 0.101.0 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-link](https://github.com/microsoft/windows-rs) | 0.2.1 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
+| [windows-numerics](https://github.com/microsoft/windows-rs) | 0.101.0 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-numerics](https://github.com/microsoft/windows-rs) | 0.2.0 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-numerics](https://github.com/microsoft/windows-rs) | 0.3.1 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
+| [windows-reference](https://github.com/microsoft/windows-rs) | 0.101.0 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-registry](https://github.com/microsoft/windows-rs) | 0.4.0 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-registry](https://github.com/microsoft/windows-rs) | 0.6.1 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-result](https://github.com/microsoft/windows-rs) | 0.1.2 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-result](https://github.com/microsoft/windows-rs) | 0.100.0 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
+| [windows-result](https://github.com/microsoft/windows-rs) | 0.101.0 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-result](https://github.com/microsoft/windows-rs) | 0.3.4 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-result](https://github.com/microsoft/windows-rs) | 0.4.1 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-strings](https://github.com/microsoft/windows-rs) | 0.100.0 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
+| [windows-strings](https://github.com/microsoft/windows-rs) | 0.101.0 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-strings](https://github.com/microsoft/windows-rs) | 0.3.1 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-strings](https://github.com/microsoft/windows-rs) | 0.4.2 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-strings](https://github.com/microsoft/windows-rs) | 0.5.1 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
@@ -1080,7 +1091,9 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [windows-targets](https://github.com/microsoft/windows-rs) | 0.52.6 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-targets](https://github.com/microsoft/windows-rs) | 0.53.5 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-threading](https://github.com/microsoft/windows-rs) | 0.1.0 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
+| [windows-threading](https://github.com/microsoft/windows-rs) | 0.101.0 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-threading](https://github.com/microsoft/windows-rs) | 0.2.1 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
+| [windows-time](https://github.com/microsoft/windows-rs) | 0.101.0 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows-version](https://github.com/microsoft/windows-rs) | 0.1.7 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows_aarch64_gnullvm](https://github.com/microsoft/windows-rs) | 0.42.2 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
 | [windows_aarch64_gnullvm](https://github.com/microsoft/windows-rs) | 0.48.5 | MIT OR Apache-2.0 | [1](text/license-apache-2-cb3b46a575dd.txt), [2](text/license-mit-3d4ada4e04d1.txt) |
@@ -1245,7 +1258,7 @@ Bundled into the web client and the editor used inside the apps.
 | [highlight.js](https://github.com/highlightjs/highlight.js) | 11.12.0 | BSD-3-Clause | [1](text/license-6c081431591d.txt) |
 | [katex](https://github.com/KaTeX/KaTeX) | 0.19.1 | MIT | [1](text/license-766ccc1f306c.txt) |
 | [linkify-it](https://github.com/markdown-it/linkify-it) | 6.1.0 | MIT | [1](text/license-95e3f7f0e81e.txt) |
-| [lucide-react](https://github.com/lucide-icons/lucide) | 1.84.0 | ISC | [1](text/license-b495047bd93a.txt) |
+| [lucide-react](https://github.com/lucide-icons/lucide) | 1.91.0 | ISC | [1](text/license-b495047bd93a.txt) |
 | [markdown-it](https://github.com/markdown-it/markdown-it) | 15.0.3 | MIT | [1](text/license-792c48c5a849.txt) |
 | [mdurl](https://github.com/markdown-it/mdurl) | 2.1.0 | MIT | [1](text/license-6b6a356c4337.txt) |
 | [punycode.js](https://github.com/mathiasbynens/punycode.js) | 2.3.1 | MIT | [1](text/license-mit-483acb265f18.txt) |
