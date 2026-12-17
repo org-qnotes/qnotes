@@ -33,13 +33,17 @@ and on the [website](https://qnotes-7as.pages.dev/#download).
 | --- | --- |
 | Windows (x86_64) | `Notes-Portable-windows-x86_64.exe` |
 | macOS (Apple silicon) | `Notes-Portable-macos-arm64.dmg` |
-| Linux (x86_64) | `Notes-Portable-linux-x86_64` or the `Notes-Installer-linux-x86_64.tar.gz` installer |
+| Linux (x86_64) | `Notes-Portable-linux-x86_64` |
 | Android 8+ | `Notes-Android-arm64.apk` |
 | iPhone | [TestFlight](https://testflight.apple.com/join/2HUJ89cc) |
 | Server (backup / relay) | `docker run -d -p 7700:7700 -v qnotes-archive:/data ghcr.io/org-qnotes/notes` |
 
-`SHA256SUMS` in each release covers its files. Desktop builds are not yet code-signed, so
-Windows SmartScreen and macOS Gatekeeper ask for confirmation the first time.
+Open the desktop app (on Linux, mark the file executable first). Choose **Install and reopen**
+to install it for your account, or **No, don’t ask again** to run in place.
+To install later, use **Settings → About → Install Notes**.
+
+`SHA256SUMS` covers the published files. Windows SmartScreen and macOS Gatekeeper may
+ask for confirmation the first time.
 
 ## Feedback and bugs
 
