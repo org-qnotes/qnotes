@@ -7,9 +7,9 @@ none. Identical texts are stored once in [`text/`](text/).
 
 This list is generated from the release sources by `scripts/release/third-party-licenses.py`.
 
-- [Rust crates](#rust-crates) — 1155 components
+- [Rust crates](#rust-crates) — 1197 components
 - [Web packages](#web-packages) — 72 components
-- [Android libraries](#android-libraries) — 26 components
+- [Android libraries](#android-libraries) — 30 components
 - [Geographic data](#geographic-data) — 3 components
 
 ## Rust crates
@@ -173,6 +173,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [constant_time_eq](https://codeberg.org/cesarb/constant_time_eq) | 0.6.2 | CC0-1.0 OR MIT-0 OR Apache-2.0 | [1](text/license-apache-b30df9a48463.txt), [2](text/license-cc0-a2010f343487.txt), [3](text/license-mit0-9a3aeb3f6365.txt) |
 | [convert_case](https://github.com/rutrum/convert-case) | 0.10.0 | MIT | [1](text/license-e100f7104b0d.txt) |
 | [convert_case](https://github.com/rutrum/convert-case) | 0.11.0 | MIT | [1](text/license-e100f7104b0d.txt) |
+| [cookie](https://github.com/SergioBenitez/cookie-rs) | 0.18.4 | MIT OR Apache-2.0 | [1](text/license-apache-9b1e51075f29.txt), [2](text/license-mit-f28420c1906a.txt) |
 | [cordyceps](https://github.com/hawkw/mycelium) | 0.3.5 | MIT | [1](text/license-d35f1d27734e.txt) |
 | [core-foundation](https://github.com/servo/core-foundation-rs) | 0.10.1 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-62065228e42c.txt) |
 | [core-foundation-sys](https://github.com/servo/core-foundation-rs) | 0.8.7 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-62065228e42c.txt) |
@@ -196,6 +197,8 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [crunchy](https://github.com/eira-fransham/crunchy) | 0.2.4 | MIT | [1](text/license-3eab77734a18.txt) |
 | [crypto-common](https://github.com/RustCrypto/traits) | 0.1.7 | MIT OR Apache-2.0 | [1](text/license-apache-6aed14a79871.txt), [2](text/license-mit-3521672491a3.txt) |
 | [crypto-common](https://github.com/RustCrypto/traits) | 0.2.2 | MIT OR Apache-2.0 | [1](text/license-apache-6aed14a79871.txt), [2](text/license-mit-d2e7ec5355c9.txt) |
+| [cssparser](https://github.com/servo/rust-cssparser) | 0.38.0 | MPL-2.0 | [1](text/license-1f256ecad192.txt) |
+| [cssparser-macros](https://github.com/servo/rust-cssparser) | 0.7.1 | MPL-2.0 | [1](text/license-1f256ecad192.txt) |
 | [ctor](https://github.com/mmastrac/linktime) | 1.0.15 | Apache-2.0 OR MIT | [1](text/license-apache-a8ad31b1c3f4.txt), [2](text/license-mit-fd80a26fbb3f.txt) |
 | [ctr](https://github.com/RustCrypto/block-modes) | 0.10.1 | MIT OR Apache-2.0 | [1](text/license-apache-6aed14a79871.txt), [2](text/license-mit-63af4bea227c.txt) |
 | [ctutils](https://github.com/RustCrypto/utils) | 0.4.9 | Apache-2.0 OR MIT | [1](text/license-apache-50e6751797c5.txt), [2](text/license-mit-91585c36e4fb.txt) |
@@ -224,8 +227,11 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [dlib](https://github.com/elinorbgr/dlib) | 0.5.3 | MIT | [1](text/license-7bbe6f97e377.txt) |
 | [dlopen2](https://github.com/OpenByteDev/dlopen2) | 0.8.2 | MIT | [1](text/spdx-MIT.txt) |
 | [document-features](https://github.com/slint-ui/document-features) | 0.2.12 | MIT OR Apache-2.0 | [1](text/license-apache-074e6e32c86a.txt), [2](text/license-mit-aa893340d14b.txt) |
+| [dom_query](https://github.com/niklak/dom_query) | 0.30.1 | MIT | [1](text/license-ac481b3d81aa.txt) |
 | [downcast-rs](https://github.com/marcianx/downcast-rs) | 1.2.1 | MIT/Apache-2.0 | [1](text/license-apache-af975c9737b3.txt), [2](text/license-mit-fb252fecf98d.txt) |
 | [dpi](https://github.com/rust-windowing/winit) | 0.1.2 | Apache-2.0 AND MIT | [1](text/license-a8ad31b1c3f4.txt), [2](text/license-libm-mit-9eff396a99ba.txt) |
+| [dtoa](https://github.com/dtolnay/dtoa) | 1.0.11 | MIT OR Apache-2.0 | [1](text/license-apache-b30df9a48463.txt), [2](text/license-mit-23f18e03dc49.txt) |
+| [dtoa-short](https://github.com/upsuper/dtoa-short) | 0.3.5 | MPL-2.0 | [1](text/license-1f256ecad192.txt) |
 | [dunce](https://gitlab.com/kornelski/dunce) | 1.0.5 | CC0-1.0 OR MIT-0 OR Apache-2.0 | [1](text/license-a2010f343487.txt) |
 | [dwrote](https://github.com/servo/dwrote-rs) | 0.11.5 | MPL-2.0 | [1](text/spdx-MPL-2.0.txt) |
 | [dyn-clone](https://github.com/dtolnay/dyn-clone) | 1.0.20 | MIT OR Apache-2.0 | [1](text/license-apache-b30df9a48463.txt), [2](text/license-mit-23f18e03dc49.txt) |
@@ -292,6 +298,8 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [form_urlencoded](https://github.com/servo/rust-url) | 1.2.3 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-20c7855c364d.txt) |
 | [freetype-sys](https://github.com/PistonDevelopers/freetype-sys.git) | 0.20.1 | MIT | [1](text/license-4582cad13849.txt) |
 | [fs-err](https://github.com/andrewhickman/fs-err) | 3.3.2 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-23f18e03dc49.txt) |
+| [fs2](https://github.com/danburkert/fs2-rs) | 0.4.3 | MIT/Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-7b63ecd5f190.txt) |
+| [fuser](https://github.com/cberner/fuser) | 0.23.0 | MIT | [1](text/license-e5de4041803c.txt) |
 | [futf](https://github.com/servo/futf) | 0.1.5 | MIT / Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-60a7062291b0.txt) |
 | [futures](https://github.com/rust-lang/futures-rs) | 0.3.34 | MIT OR Apache-2.0 | [1](text/license-apache-8337133fbd3c.txt), [2](text/license-mit-6652c868f35d.txt) |
 | [futures-buffered](https://github.com/conradludgate/futures-buffered) | 0.2.14 | MIT | [1](text/license-dd36422306cd.txt) |
@@ -394,6 +402,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [hmac](https://github.com/RustCrypto/MACs) | 0.13.0 | MIT OR Apache-2.0 | [1](text/license-apache-6aed14a79871.txt), [2](text/license-mit-9e0dfd2dd417.txt) |
 | [hpke](https://github.com/rozbb/rust-hpke) | 0.15.3 | MIT/Apache-2.0 | [1](text/license-apache-a84d077b0e89.txt), [2](text/license-mit-0967d697f912.txt) |
 | [html5ever](https://github.com/servo/html5ever) | 0.27.0 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-86dd7f026f91.txt) |
+| [html5ever](https://github.com/servo/html5ever) | 0.40.1 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-86dd7f026f91.txt) |
 | [http](https://github.com/hyperium/http) | 1.6.0 | MIT OR Apache-2.0 | [1](text/license-apache-336977372a40.txt), [2](text/license-mit-dc91f8200e4b.txt) |
 | [http-body](https://github.com/hyperium/http-body) | 1.1.0 | MIT | [1](text/license-248378d0a338.txt) |
 | [http-body-util](https://github.com/hyperium/http-body) | 0.1.5 | MIT | [1](text/license-248378d0a338.txt) |
@@ -447,6 +456,8 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [itertools](https://github.com/rust-itertools/itertools) | 0.14.0 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-7576269ea71f.txt) |
 | [itertools](https://github.com/rust-itertools/itertools) | 0.15.0 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-7576269ea71f.txt) |
 | [itoa](https://github.com/dtolnay/itoa) | 1.0.19 | MIT OR Apache-2.0 | [1](text/license-apache-b30df9a48463.txt), [2](text/license-mit-23f18e03dc49.txt) |
+| [javascriptcore-rs](https://github.com/tauri-apps/javascriptcore-rs) | 2.1.0 | MIT | [1](text/license-a0acdc9f96ac.txt) |
+| [javascriptcore-rs-sys](https://github.com/tauri-apps/javascriptcore-rs) | 2.1.0 | MIT | [1](text/license-bb8c4e3a2aae.txt) |
 | [jiff](https://github.com/BurntSushi/jiff) | 0.2.46 | Unlicense OR MIT | [1](text/copying-01c266bced4a.txt), [2](text/license-mit-0f96a83840e1.txt), [3](text/unlicense-7e12e5df4bae.txt) |
 | [jiff](https://github.com/BurntSushi/jiff) | 1.1.1 | Unlicense OR MIT | [1](text/copying-01c266bced4a.txt), [2](text/license-mit-0f96a83840e1.txt), [3](text/unlicense-7e12e5df4bae.txt) |
 | [jiff-core](https://github.com/BurntSushi/jiff) | 0.1.8 | Unlicense OR MIT | [1](text/copying-01c266bced4a.txt), [2](text/license-mit-0f96a83840e1.txt), [3](text/unlicense-7e12e5df4bae.txt) |
@@ -464,6 +475,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [jni-sys](https://github.com/jni-rs/jni-sys) | 0.4.1 | MIT OR Apache-2.0 | [1](text/license-apache-a8ad31b1c3f4.txt), [2](text/license-mit-1d85bd754b04.txt) |
 | [jni-sys-macros](https://github.com/jni-rs/jni-sys) | 0.4.1 | MIT OR Apache-2.0 | [1](text/spdx-MIT.txt), [2](text/spdx-Apache-2.0.txt) |
 | [js-sys](https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/js-sys) | 0.3.107 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-378f5840b258.txt) |
+| [kamadak-exif](https://github.com/kamadak/exif-rs) | 0.6.2 | BSD-2-Clause | [1](text/license-17c496a77909.txt) |
 | [keccak](https://github.com/RustCrypto/sponges) | 0.2.4 | Apache-2.0 OR MIT | [1](text/license-apache-6aed14a79871.txt), [2](text/license-mit-8c7516d4b27b.txt) |
 | [kem](https://github.com/RustCrypto/traits) | 0.3.0 | Apache-2.0 OR MIT | [1](text/license-apache-f25e815326bb.txt), [2](text/license-mit-d2e7ec5355c9.txt) |
 | [keyboard-types](https://github.com/rust-windowing/keyboard-types) | 0.8.3 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-dd57ede7eb6b.txt) |
@@ -513,6 +525,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [manyhow-macros](https://github.com/ModProg/manyhow) | 0.14.1 | MIT OR Apache-2.0 | [1](text/license-7b273685779b.txt) |
 | [markdown](https://github.com/wooorm/markdown-rs) | 1.0.0 | MIT | [1](text/license-e620971c29d7.txt) |
 | [markup5ever](https://github.com/servo/html5ever) | 0.12.1 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-86dd7f026f91.txt) |
+| [markup5ever](https://github.com/servo/html5ever) | 0.40.0 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-86dd7f026f91.txt) |
 | [markup5ever_rcdom](https://github.com/servo/html5ever) | 0.3.0 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-86dd7f026f91.txt) |
 | [matchers](https://github.com/hawkw/matchers) | 0.2.0 | MIT | [1](text/license-a47129d73875.txt) |
 | [matchit](https://github.com/ibraheemdev/matchit) | 0.8.4 | MIT AND BSD-3-Clause | [1](text/license-de701d0618d6.txt), [2](text/license-162ce11ad713.txt) |
@@ -536,6 +549,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [multiversion](https://github.com/calebzulawski/multiversion) | 0.8.1 | MIT OR Apache-2.0 | [1](text/license-apache-50e6751797c5.txt), [2](text/license-mit-3c92a19e5417.txt) |
 | [multiversion-macros](https://github.com/calebzulawski/multiversion) | 0.8.1 | MIT OR Apache-2.0 | [1](text/license-apache-50e6751797c5.txt), [2](text/license-mit-3c92a19e5417.txt) |
 | [multiversion_no_op](https://github.com/hsivonen/multiversion_no_op) | 1.0.0 | Apache-2.0 OR MIT | [1](text/copyright-d2a809eafabb.txt), [2](text/license-apache-50e6751797c5.txt), [3](text/license-mit-3fa4ca83dcc9.txt) |
+| [mutate_once](https://github.com/kamadak/mutate_once-rs) | 0.1.2 | BSD-2-Clause | [1](text/license-0c1b89e5705a.txt) |
 | [n0-dns-resolver](https://github.com/n0-computer/iroh) | 0.1.2 | MIT OR Apache-2.0 | [1](text/license-apache-ad0ae7131aa9.txt), [2](text/license-mit-f169adb8124d.txt) |
 | [n0-error](https://github.com/n0-computer/n0-error) | 1.0.3 | MIT OR Apache-2.0 | [1](text/license-apache-62a64d20eca8.txt), [2](text/license-mit-339060c99d5c.txt) |
 | [n0-error-macros](https://github.com/n0-computer/n0-error) | 1.0.3 | MIT OR Apache-2.0 | [1](text/spdx-MIT.txt), [2](text/spdx-Apache-2.0.txt) |
@@ -543,6 +557,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [n0-watcher](https://github.com/n0-computer/n0-watcher) | 1.0.1 | MIT OR Apache-2.0 | [1](text/license-apache-62a64d20eca8.txt), [2](text/license-mit-339060c99d5c.txt) |
 | [naga](https://github.com/gfx-rs/wgpu) | 31.0.1 | MIT OR Apache-2.0 | [1](text/license-bb28c48e3e07.txt), [2](text/license-f427ebe372a8.txt) |
 | [naga-types](https://github.com/gfx-rs/wgpu) | 31.0.1 | MIT OR Apache-2.0 | [1](text/license-bb28c48e3e07.txt), [2](text/license-f427ebe372a8.txt) |
+| [ndk](https://github.com/rust-mobile/ndk) | 0.9.0 | MIT OR Apache-2.0 | [1](text/spdx-MIT.txt), [2](text/spdx-Apache-2.0.txt) |
 | [ndk-context](https://github.com/rust-windowing/android-ndk-rs) | 0.1.1 | MIT OR Apache-2.0 | [1](text/spdx-MIT.txt), [2](text/spdx-Apache-2.0.txt) |
 | [ndk-sys](https://github.com/rust-mobile/ndk) | 0.6.0+11769913 | MIT OR Apache-2.0 | [1](text/spdx-MIT.txt), [2](text/spdx-Apache-2.0.txt) |
 | [netdev](https://github.com/shellrow/netdev) | 0.48.1 | MIT | [1](text/license-766312a83b49.txt) |
@@ -552,6 +567,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [netlink-sys](https://github.com/rust-netlink/netlink-sys) | 0.9.0 | MIT | [1](text/license-mit-964a53330f9c.txt) |
 | [netwatch](https://github.com/n0-computer/net-tools) | 0.20.3 | MIT OR Apache-2.0 | [1](text/spdx-MIT.txt), [2](text/spdx-Apache-2.0.txt) |
 | [new_debug_unreachable](https://github.com/mbrubeck/rust-debug-unreachable) | 1.0.6 | MIT | [1](text/license-mit-f7715d38a3fa.txt) |
+| [nix](https://github.com/nix-rust/nix) | 0.32.0 | MIT | [1](text/license-66e3ee1fa7f9.txt) |
 | [no_std_io2](https://github.com/wcampbell0x2a/no-std-io2) | 0.9.4 | Apache-2.0 OR MIT | [1](text/license-apache-a8ad31b1c3f4.txt), [2](text/license-mit-f21c3bfdc477.txt) |
 | [nohash-hasher](https://github.com/paritytech/nohash-hasher) | 0.2.0 | Apache-2.0 OR MIT | [1](text/license-apache-50e6751797c5.txt), [2](text/license-mit-ec353d4fecf7.txt) |
 | [nom](https://github.com/Geal/nom) | 7.1.3 | MIT | [1](text/license-4dbda0434445.txt) |
@@ -561,6 +577,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [noq-proto](https://github.com/n0-computer/noq) | 1.7.0 | MIT OR Apache-2.0 | [1](text/license-apache-560c32be70d4.txt), [2](text/license-mit-9e654cd17a17.txt) |
 | [noq-udp](https://github.com/n0-computer/noq) | 1.7.0 | MIT OR Apache-2.0 | [1](text/license-apache-560c32be70d4.txt), [2](text/license-mit-9e654cd17a17.txt) |
 | [normpath](https://github.com/dylni/normpath) | 1.5.2 | MIT OR Apache-2.0 | [1](text/copyright-5efa35ce336a.txt), [2](text/license-apache-bb28c48e3e07.txt), [3](text/license-mit-e021c8dfcb52.txt), [4](text/license-third-party-6caa651183dd.txt) |
+| [notify](https://github.com/notify-rs/notify.git) | 8.2.1 | CC0-1.0 | [1](text/license-cc0-29f359024dac.txt) |
 | [notify](https://github.com/notify-rs/notify.git) | 9.0.0 | CC0-1.0 | [1](text/license-cc0-29f359024dac.txt) |
 | [notify-rust](https://github.com/hoodie/notify-rust) | 4.19.0 | MIT OR Apache-2.0 | [1](text/license-apache-a8ad31b1c3f4.txt), [2](text/license-mit-d848c165548b.txt) |
 | [notify-types](https://github.com/notify-rs/notify.git) | 2.3.1 | MIT OR Apache-2.0 | [1](text/license-apache-7ebd41b9bcb7.txt), [2](text/license-mit-b63e167d61ce.txt) |
@@ -595,6 +612,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [objc2-core-text](https://github.com/madsmtm/objc2) | 0.3.2 | Zlib OR Apache-2.0 OR MIT | [1](text/spdx-Zlib.txt), [2](text/spdx-Apache-2.0.txt), [3](text/spdx-MIT.txt) |
 | [objc2-core-video](https://github.com/madsmtm/objc2) | 0.3.2 | Zlib OR Apache-2.0 OR MIT | [1](text/spdx-Zlib.txt), [2](text/spdx-Apache-2.0.txt), [3](text/spdx-MIT.txt) |
 | [objc2-encode](https://github.com/madsmtm/objc2) | 4.1.0 | MIT | [1](text/spdx-MIT.txt) |
+| [objc2-exception-helper](https://github.com/madsmtm/objc2) | 0.1.1 | Zlib OR Apache-2.0 OR MIT | [1](text/spdx-Zlib.txt), [2](text/spdx-Apache-2.0.txt), [3](text/spdx-MIT.txt) |
 | [objc2-foundation](https://github.com/madsmtm/objc2) | 0.2.2 | MIT | [1](text/spdx-MIT.txt) |
 | [objc2-foundation](https://github.com/madsmtm/objc2) | 0.3.2 | MIT | [1](text/spdx-MIT.txt) |
 | [objc2-io-surface](https://github.com/madsmtm/objc2) | 0.3.2 | Zlib OR Apache-2.0 OR MIT | [1](text/spdx-Zlib.txt), [2](text/spdx-Apache-2.0.txt), [3](text/spdx-MIT.txt) |
@@ -607,6 +625,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [objc2-ui-kit](https://github.com/madsmtm/objc2) | 0.3.2 | Zlib OR Apache-2.0 OR MIT | [1](text/spdx-Zlib.txt), [2](text/spdx-Apache-2.0.txt), [3](text/spdx-MIT.txt) |
 | [objc2-uniform-type-identifiers](https://github.com/madsmtm/objc2) | 0.3.2 | Zlib OR Apache-2.0 OR MIT | [1](text/spdx-Zlib.txt), [2](text/spdx-Apache-2.0.txt), [3](text/spdx-MIT.txt) |
 | [objc2-user-notifications](https://github.com/madsmtm/objc2) | 0.3.2 | Zlib OR Apache-2.0 OR MIT | [1](text/spdx-Zlib.txt), [2](text/spdx-Apache-2.0.txt), [3](text/spdx-MIT.txt) |
+| [objc2-web-kit](https://github.com/madsmtm/objc2) | 0.3.2 | Zlib OR Apache-2.0 OR MIT | [1](text/spdx-Zlib.txt), [2](text/spdx-Apache-2.0.txt), [3](text/spdx-MIT.txt) |
 | [object](https://github.com/gimli-rs/object) | 0.40.0 | Apache-2.0 OR MIT | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-0b74dfa0bcee.txt) |
 | [oid-registry](https://github.com/rusticata/oid-registry.git) | 0.8.1 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-a5c61b93b6ee.txt) |
 | [once_cell](https://github.com/matklad/once_cell) | 1.21.4 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-23f18e03dc49.txt) |
@@ -627,6 +646,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [parking](https://github.com/smol-rs/parking) | 2.2.1 | Apache-2.0 OR MIT | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-23f18e03dc49.txt), [3](text/license-third-party-9a6d7a3c1b8e.txt) |
 | [parking_lot](https://github.com/Amanieu/parking_lot) | 0.12.5 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-c9a75f18b9ab.txt) |
 | [parking_lot_core](https://github.com/Amanieu/parking_lot) | 0.9.12 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-c9a75f18b9ab.txt) |
+| [password-hash](https://github.com/RustCrypto/traits) | 0.6.1 | MIT OR Apache-2.0 | [1](text/license-apache-6aed14a79871.txt), [2](text/license-mit-d8c4ab431f20.txt) |
 | [paste](https://github.com/dtolnay/paste) | 1.0.15 | MIT OR Apache-2.0 | [1](text/license-apache-b30df9a48463.txt), [2](text/license-mit-23f18e03dc49.txt) |
 | [pastey](https://github.com/as1100k/pastey) | 0.1.1 | MIT OR Apache-2.0 | [1](text/license-apache-b30df9a48463.txt), [2](text/license-mit-23f18e03dc49.txt) |
 | [pastey](https://github.com/as1100k/pastey) | 0.2.3 | MIT OR Apache-2.0 | [1](text/license-apache-b30df9a48463.txt), [2](text/license-mit-23f18e03dc49.txt) |
@@ -642,6 +662,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [perf-event2](https://github.com/Phantomical/perf-event.git) | 0.7.4 | MIT OR Apache-2.0 | [1](text/spdx-MIT.txt), [2](text/spdx-Apache-2.0.txt) |
 | [petgraph](https://github.com/petgraph/petgraph) | 0.8.3 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-7576269ea71f.txt) |
 | [pharos](https://github.com/najamelan/pharos) | 0.5.3 | Unlicense | [1](text/spdx-Unlicense.txt) |
+| [phc](https://github.com/RustCrypto/formats) | 0.6.1 | Apache-2.0 OR MIT | [1](text/license-apache-6aed14a79871.txt), [2](text/license-mit-57a4d75c1d09.txt) |
 | [phf](https://github.com/rust-phf/rust-phf) | 0.11.3 | MIT | [1](text/license-0ab4d106b6fa.txt) |
 | [phf](https://github.com/rust-phf/rust-phf) | 0.13.1 | MIT | [1](text/license-0ab4d106b6fa.txt) |
 | [phf](https://github.com/rust-phf/rust-phf) | 0.14.0 | MIT | [1](text/license-0ab4d106b6fa.txt) |
@@ -694,6 +715,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [pulldown-cmark](https://github.com/raphlinus/pulldown-cmark) | 0.13.6 | MIT | [1](text/license-c4f10f55904b.txt) |
 | [pxfm](https://github.com/awxkee/pxfm) | 0.2.2 | BSD-3-Clause OR Apache-2.0 | [1](text/license-apache-eefdaaf8f4ef.txt), [2](text/license-4b6c5ac5c550.txt) |
 | [qoi](https://github.com/aldanor/qoi-rust) | 0.4.1 | MIT/Apache-2.0 | [1](text/license-apache-af975c9737b3.txt), [2](text/license-mit-45adbcb6d50e.txt) |
+| [qrcode](https://github.com/kennytm/qrcode-rust) | 0.14.1 | MIT OR Apache-2.0 | [1](text/license-apache-50e6751797c5.txt), [2](text/license-mit-3c33ed359e50.txt) |
 | [qrcode](https://github.com/kennytm/qrcode-rust) | 0.15.0 | MIT OR Apache-2.0 | [1](text/license-apache-50e6751797c5.txt), [2](text/license-mit-3c33ed359e50.txt) |
 | [quick-error](http://github.com/tailhook/quick-error) | 1.2.3 | MIT/Apache-2.0 | [1](text/license-apache-a8ad31b1c3f4.txt), [2](text/license-mit-058f01fe1816.txt) |
 | [quick-error](http://github.com/tailhook/quick-error) | 2.0.1 | MIT/Apache-2.0 | [1](text/license-apache-a8ad31b1c3f4.txt), [2](text/license-mit-058f01fe1816.txt) |
@@ -796,6 +818,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [security-framework](https://github.com/kornelski/rust-security-framework) | 3.7.0 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-91e934255ba3.txt) |
 | [security-framework-sys](https://github.com/kornelski/rust-security-framework) | 2.17.0 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-91e934255ba3.txt) |
 | [seize](https://github.com/ibraheemdev/seize) | 0.5.1 | MIT | [1](text/license-de701d0618d6.txt) |
+| [selectors](https://github.com/servo/stylo) | 0.41.0 | MPL-2.0 | [1](text/spdx-MPL-2.0.txt) |
 | [self_cell](https://github.com/Voultapher/self_cell) | 1.3.0 | Apache-2.0 OR GPL-2.0-only | [1](text/license-apache-50e6751797c5.txt), [2](text/license-gplv2-b90ed8150a6d.txt) |
 | [semver](https://github.com/dtolnay/semver) | 1.0.28 | MIT OR Apache-2.0 | [1](text/license-apache-b30df9a48463.txt), [2](text/license-mit-23f18e03dc49.txt) |
 | [send_wrapper](https://github.com/thk1/send_wrapper) | 0.6.0 | MIT/Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-23f18e03dc49.txt) |
@@ -812,6 +835,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [serde_spanned](https://github.com/toml-rs/toml) | 1.1.3 | MIT OR Apache-2.0 | [1](text/license-apache-2615b7a45c20.txt), [2](text/license-mit-6efb0476a1cc.txt) |
 | [serde_urlencoded](https://github.com/nox/serde_urlencoded) | 0.7.1 | MIT/Apache-2.0 | [1](text/license-apache-b30df9a48463.txt), [2](text/license-mit-b9eb26629432.txt) |
 | [serdect](https://github.com/RustCrypto/formats) | 0.4.3 | Apache-2.0 OR MIT | [1](text/license-apache-50e6751797c5.txt), [2](text/license-mit-2ca999604362.txt) |
+| [servo_arc](https://github.com/servo/stylo) | 0.5.0 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-23f18e03dc49.txt) |
 | [sha1](https://github.com/RustCrypto/hashes) | 0.10.7 | MIT OR Apache-2.0 | [1](text/license-apache-6aed14a79871.txt), [2](text/license-mit-b4eb00df6e2a.txt) |
 | [sha1](https://github.com/RustCrypto/hashes) | 0.11.0 | MIT OR Apache-2.0 | [1](text/license-apache-6aed14a79871.txt), [2](text/license-mit-831e0f43ad0b.txt) |
 | [sha1_smol](https://github.com/mitsuhiko/sha1-smol) | 1.0.1 | BSD-3-Clause | [1](text/license-282a21b07104.txt) |
@@ -841,6 +865,8 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [smol](https://github.com/smol-rs/smol) | 2.0.2 | Apache-2.0 OR MIT | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-23f18e03dc49.txt) |
 | [smol_str](https://github.com/rust-lang/rust-analyzer/tree/master/lib/smol_str) | 0.3.7 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-23f18e03dc49.txt) |
 | [socket2](https://github.com/rust-lang/socket2) | 0.6.7 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-378f5840b258.txt) |
+| [soup3](https://gitlab.gnome.org/World/Rust/soup3-rs) | 0.9.0 | MIT | [1](text/license-bb8c4e3a2aae.txt) |
+| [soup3-sys](https://gitlab.gnome.org/World/Rust/soup3-rs) | 0.9.0 | MIT | [1](text/license-bb8c4e3a2aae.txt) |
 | [spellbook](https://github.com/helix-editor/spellbook) | 0.4.2 | MPL-2.0 | [1](text/license-1f256ecad192.txt) |
 | [spez](https://github.com/m-ou-se/spez) | 0.1.2 | BSD-2-Clause | [1](text/license-26cdda6660b4.txt) |
 | [spin](https://github.com/mvdnes/spin-rs.git) | 0.10.1 | MIT | [1](text/license-58545fed1565.txt) |
@@ -854,6 +880,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [str_indices](https://github.com/cessen/str_indices) | 0.4.4 | MIT OR Apache-2.0 | [1](text/license-apache-b68caf3e8027.txt), [2](text/license-mit-508a77d2e7b5.txt) |
 | [strict-num](https://github.com/RazrFalcon/strict-num) | 0.1.1 | MIT | [1](text/license-3085885678bb.txt) |
 | [string-interner](https://github.com/robbepop/string-interner) | 0.19.0 | MIT/Apache-2.0 | [1](text/license-apache-1129d26272a0.txt), [2](text/license-mit-7f304506d28a.txt) |
+| [string_cache](https://github.com/servo/string-cache) | 0.11.0 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-62065228e42c.txt) |
 | [string_cache](https://github.com/servo/string-cache) | 0.8.9 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-62065228e42c.txt) |
 | [strsim](https://github.com/rapidfuzz/strsim-rs) | 0.11.1 | MIT | [1](text/license-1e697ce8d214.txt) |
 | [strum](https://github.com/Peternator7/strum) | 0.28.0 | MIT | [1](text/license-8bce3b45e49e.txt) |
@@ -875,11 +902,13 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [system-configuration-sys](https://github.com/mullvad/system-configuration-rs) | 0.6.0 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-000cbb5bea6f.txt) |
 | [system-fonts](https://github.com/yijehyung/system-fonts) | 0.1.2 | MIT OR Apache-2.0 | [1](text/license-apache-50e6751797c5.txt), [2](text/license-mit-7912fc016d1d.txt) |
 | [taffy](https://github.com/DioxusLabs/taffy) | 0.16.1 | MIT | [1](text/spdx-MIT.txt) |
+| [tao-macros](https://github.com/tauri-apps/tao) | 0.1.4 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-ca52f53b2ee0.txt), [3](text/license-8f96817f33d0.txt) |
 | [target-features](https://github.com/calebzulawski/target-features) | 0.1.6 | MIT OR Apache-2.0 | [1](text/license-apache-50e6751797c5.txt), [2](text/license-mit-6cfe51b21bd3.txt) |
 | [target-lexicon](https://github.com/bytecodealliance/target-lexicon) | 0.13.6 | Apache-2.0 WITH LLVM-exception | [1](text/license-ae6e99144a73.txt) |
 | [tauri-winrt-notification](https://github.com/tauri-apps/winrt-notification) | 0.8.1 | MIT OR Apache-2.0 | [1](text/license-a212bb763e1d.txt), [2](text/license-apache-2-bb28c48e3e07.txt), [3](text/license-mit-9dd42ea92cff.txt) |
 | [tempfile](https://github.com/Stebalien/tempfile) | 3.27.0 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-8b427f5bc501.txt) |
 | [tendril](https://github.com/servo/tendril) | 0.4.3 | MIT/Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-60a7062291b0.txt) |
+| [tendril](https://github.com/servo/html5ever) | 0.5.1 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-60a7062291b0.txt) |
 | [termcolor](https://github.com/BurntSushi/termcolor) | 1.4.1 | Unlicense OR MIT | [1](text/copying-01c266bced4a.txt), [2](text/license-mit-0f96a83840e1.txt), [3](text/unlicense-7e12e5df4bae.txt) |
 | [textwrap](https://github.com/mgeisler/textwrap) | 0.16.4 | MIT | [1](text/license-ce93600c49fb.txt) |
 | [thiserror](https://github.com/dtolnay/thiserror) | 1.0.69 | MIT OR Apache-2.0 | [1](text/license-apache-b30df9a48463.txt), [2](text/license-mit-23f18e03dc49.txt) |
@@ -926,6 +955,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [tracing-core](https://github.com/tokio-rs/tracing) | 0.1.37 | MIT | [1](text/license-898b1ae9821e.txt) |
 | [tracing-log](https://github.com/tokio-rs/tracing) | 0.2.0 | MIT | [1](text/license-898b1ae9821e.txt) |
 | [tracing-subscriber](https://github.com/tokio-rs/tracing) | 0.3.24 | MIT | [1](text/license-898b1ae9821e.txt) |
+| [trash](https://github.com/Byron/trash-rs) | 5.4.2 | MIT | [1](text/license-1ea4646aa195.txt) |
 | [tray-icon](https://github.com/tauri-apps/tray-icon) | 0.28.0 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-2ab5537b8c0c.txt), [3](text/license-44181d1db740.txt) |
 | [tree_magic_mini](https://github.com/mbrubeck/tree_magic/) | 3.2.2 | MIT | [1](text/license-a7cea8a5a56b.txt) |
 | [triomphe](https://github.com/Manishearth/triomphe) | 0.1.17 | MIT OR Apache-2.0 | [1](text/license-apache-de65c0b8bf51.txt), [2](text/license-mit-15656cc11a83.txt) |
@@ -936,6 +966,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [turboshake](https://github.com/RustCrypto/XOFs) | 0.7.1 | MIT OR Apache-2.0 | [1](text/license-apache-6aed14a79871.txt), [2](text/license-mit-083cb05a34eb.txt) |
 | [two-face](https://github.com/CosmicHorrorDev/two-face) | 0.4.5 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-aa1a80992095.txt) |
 | [two-face](https://codeberg.org/CosmicHarper/two-face) | 0.5.3+bat-0.27.0 | MIT OR Apache-2.0 | [1](text/license-apache-bd93cfebda55.txt), [2](text/license-mit-7206e5cec386.txt) |
+| [typed-path](https://github.com/chipsenkbeil/typed-path) | 0.13.0 | MIT OR Apache-2.0 | [1](text/license-apache-b30df9a48463.txt), [2](text/license-mit-23f18e03dc49.txt) |
 | [typenum](https://github.com/paholg/typenum) | 1.20.1 | MIT OR Apache-2.0 | [1](text/license-36bb253818ac.txt), [2](text/license-apache-adb48f9ee5be.txt), [3](text/license-mit-a825bd853ab7.txt) |
 | [uds_windows](https://github.com/haraldh/rust_uds_windows) | 1.2.1 | MIT | [1](text/license-09c990d042f0.txt) |
 | [unarray](https://github.com/cameron1024/unarray) | 0.1.4 | MIT OR Apache-2.0 | [1](text/license-apache-50e6751797c5.txt), [2](text/license-mit-002c2696d92b.txt) |
@@ -964,10 +995,13 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [uniffi_udl](https://github.com/mozilla/uniffi-rs) | 0.33.0 | MPL-2.0 | [1](text/spdx-MPL-2.0.txt) |
 | [universal-hash](https://github.com/RustCrypto/traits) | 0.6.1 | MIT OR Apache-2.0 | [1](text/license-apache-6aed14a79871.txt), [2](text/license-mit-efa52eb70a77.txt) |
 | [untrusted](https://github.com/briansmith/untrusted) | 0.9.0 | ISC | [1](text/license-7abd9b6960dc.txt) |
+| [ureq](https://github.com/algesten/ureq) | 3.6.0 | MIT OR Apache-2.0 | [1](text/license-apache-50e6751797c5.txt), [2](text/license-mit-7e5886959f67.txt) |
+| [ureq-proto](https://github.com/algesten/ureq-proto) | 0.7.2 | MIT OR Apache-2.0 | [1](text/license-apache-50e6751797c5.txt), [2](text/license-mit-5b460f37be48.txt) |
 | [url](https://github.com/servo/rust-url) | 2.5.9 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-b38f11f60967.txt) |
 | [usvg](https://github.com/linebender/resvg) | 0.49.0 | Apache-2.0 OR MIT | [1](text/license-apache-bb28c48e3e07.txt), [2](text/license-mit-f5d934dc281b.txt) |
 | [usvg](https://github.com/linebender/resvg) | 0.51.0 | Apache-2.0 OR MIT | [1](text/license-apache-bb28c48e3e07.txt), [2](text/license-mit-f5d934dc281b.txt) |
 | [utf-8](https://github.com/SimonSapin/rust-utf8) | 0.7.6 | MIT OR Apache-2.0 | [1](text/license-apache-b30df9a48463.txt), [2](text/license-mit-23f18e03dc49.txt) |
+| [utf8-zero](https://github.com/algesten/utf8-zero) | 0.8.1 | MIT OR Apache-2.0 | [1](text/license-apache-b30df9a48463.txt), [2](text/license-mit-23f18e03dc49.txt) |
 | [utf8_iter](https://github.com/hsivonen/utf8_iter) | 1.1.0 | Apache-2.0 OR MIT | [1](text/copyright-c30152c94a6d.txt), [2](text/license-apache-50e6751797c5.txt), [3](text/license-mit-3fa4ca83dcc9.txt) |
 | [utf8parse](https://github.com/alacritty/vte) | 0.2.2 | Apache-2.0 OR MIT | [1](text/license-apache-b30df9a48463.txt), [2](text/license-mit-e4c9b06fa850.txt) |
 | [utf_types](https://github.com/hsivonen/utf_types) | 1.0.0 | Apache-2.0 OR MIT | [1](text/copyright-3210be7332b5.txt), [2](text/license-apache-50e6751797c5.txt), [3](text/license-mit-3fa4ca83dcc9.txt) |
@@ -1002,10 +1036,16 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [wayland-sys](https://github.com/smithay/wayland-rs) | 0.31.11 | MIT | [1](text/license-1cb6f4dee8c6.txt) |
 | [web-sys](https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/web-sys) | 0.3.107 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-378f5840b258.txt) |
 | [web-time](https://github.com/daxpedda/web-time) | 1.1.0 | MIT OR Apache-2.0 | [1](text/license-apache-485215d5d940.txt), [2](text/license-mit-f428305bbf2e.txt) |
+| [web_atoms](https://github.com/servo/html5ever) | 0.3.0 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-86dd7f026f91.txt) |
+| [webkit2gtk](https://github.com/tauri-apps/webkit2gtk-rs) | 3.1.0 | MIT | [1](text/license-3f39c032be46.txt) |
+| [webkit2gtk-sys](https://github.com/tauri-apps/webkit2gtk-rs) | 3.1.0 | MIT | [1](text/license-281b72cb0084.txt) |
 | [webp-lossy](https://github.com/AlakazamLabs/webp) | 0.2.0 | MIT OR Apache-2.0 | [1](text/license-apache-b30df9a48463.txt), [2](text/license-mit-296b96f08031.txt) |
 | [webpki-root-certs](https://github.com/rustls/webpki-roots) | 1.0.12 | CDLA-Permissive-2.0 | [1](text/license-e271993808fe.txt) |
 | [webpki-roots](https://github.com/rustls/webpki-roots) | 0.26.11 | CDLA-Permissive-2.0 | [1](text/license-e271993808fe.txt) |
 | [webpki-roots](https://github.com/rustls/webpki-roots) | 1.0.12 | CDLA-Permissive-2.0 | [1](text/license-e271993808fe.txt) |
+| [webview2-com](https://github.com/wravery/webview2-rs) | 0.39.1 | MIT | [1](text/spdx-MIT.txt) |
+| [webview2-com-macros](https://github.com/wravery/webview2-rs) | 0.8.1 | MIT | [1](text/spdx-MIT.txt) |
+| [webview2-com-sys](https://github.com/wravery/webview2-rs) | 0.39.1 | MIT | [1](text/spdx-MIT.txt) |
 | [weedle2](https://github.com/mozilla/uniffi-rs) | 5.0.0 | MIT | [1](text/license-467e2e44913e.txt) |
 | [weezl](https://github.com/image-rs/weezl) | 0.1.12 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-776aa6f89099.txt) |
 | [wgpu](https://github.com/gfx-rs/wgpu) | 31.0.1 | MIT OR Apache-2.0 | [1](text/license-bb28c48e3e07.txt), [2](text/license-f427ebe372a8.txt) |
@@ -1106,6 +1146,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [wmi](https://github.com/ohadravid/wmi-rs) | 0.18.4 | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-23f18e03dc49.txt) |
 | [write-fonts](https://github.com/googlefonts/fontations) | 0.48.1 | MIT OR Apache-2.0 | [1](text/license-apache-021661359aa1.txt), [2](text/license-mit-8a62fa27ffdc.txt) |
 | [writeable](https://github.com/unicode-org/icu4x) | 0.6.4 | Unicode-3.0 | [1](text/license-f367c1b8e1aa.txt) |
+| [wry](https://github.com/tauri-apps/wry) | 0.58.2 | Apache-2.0 OR MIT | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-ef88893533af.txt), [3](text/license-f73041468536.txt) |
 | [ws_stream_wasm](https://github.com/najamelan/ws_stream_wasm) | 0.7.5 | Unlicense | [1](text/license-88d9b4eb6057.txt) |
 | [x-wing](https://github.com/RustCrypto/KEMs/tree/master/x-wing) | 0.1.1 | Apache-2.0 OR MIT | [1](text/license-apache-6aed14a79871.txt), [2](text/license-mit-d0fb27c23e80.txt) |
 | [x11](https://github.com/AltF02/x11-rs.git) | 2.21.0 | MIT | [1](text/license-mit-23f18e03dc49.txt) |
@@ -1161,6 +1202,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [zerovec-derive](https://github.com/unicode-org/icu4x) | 0.11.7 | Unicode-3.0 | [1](text/license-f367c1b8e1aa.txt) |
 | [zgvariant](https://github.com/z-galaxy/zgvariant/) | 2.0.0 | MIT | [1](text/license-8ff2b8d1240c.txt) |
 | [zgvariant_derive](https://github.com/z-galaxy/zgvariant/) | 2.0.0 | MIT | [1](text/license-8ff2b8d1240c.txt) |
+| [zip](https://github.com/zip-rs/zip2) | 9.10.0 | MIT | [1](text/license-58545fed1565.txt) |
 | [zlib-rs](https://github.com/trifectatechfoundation/zlib-rs) | 0.6.10 | Zlib | [1](text/license-ae078f5c300d.txt) |
 | [zmij](https://github.com/dtolnay/zmij) | 1.0.23 | MIT | [1](text/license-mit-23f18e03dc49.txt) |
 | [zocket](https://github.com/z-galaxy/zocket) | 0.2.1 | MIT | [1](text/license-b4c00db7dba8.txt) |
@@ -1274,10 +1316,14 @@ Packaged into the Android app.
 | [androidx.core:core-ktx](https://maven.google.com/web/index.html#androidx.core:core-ktx) | 1.20.0 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
 | [androidx.core:core-splashscreen](https://maven.google.com/web/index.html#androidx.core:core-splashscreen) | 1.2.0 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
 | [androidx.datastore:datastore-preferences](https://maven.google.com/web/index.html#androidx.datastore:datastore-preferences) | 1.3.0 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
+| [androidx.exifinterface:exifinterface](https://maven.google.com/web/index.html#androidx.exifinterface:exifinterface) | 1.4.2 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
+| [androidx.fragment:fragment](https://maven.google.com/web/index.html#androidx.fragment:fragment) | 1.6.2 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
 | [androidx.lifecycle:lifecycle-process](https://maven.google.com/web/index.html#androidx.lifecycle:lifecycle-process) | 2.11.1 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
 | [androidx.lifecycle:lifecycle-runtime-compose](https://maven.google.com/web/index.html#androidx.lifecycle:lifecycle-runtime-compose) | 2.11.1 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
 | [androidx.lifecycle:lifecycle-service](https://maven.google.com/web/index.html#androidx.lifecycle:lifecycle-service) | 2.11.1 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
 | [androidx.lifecycle:lifecycle-viewmodel-compose](https://maven.google.com/web/index.html#androidx.lifecycle:lifecycle-viewmodel-compose) | 2.11.1 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
+| [androidx.media3:media3-exoplayer](https://maven.google.com/web/index.html#androidx.media3:media3-exoplayer) | 1.11.1 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
+| [androidx.media3:media3-ui](https://maven.google.com/web/index.html#androidx.media3:media3-ui) | 1.11.1 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
 | [androidx.webkit:webkit](https://maven.google.com/web/index.html#androidx.webkit:webkit) | 1.18.0 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
 | [androidx.work:work-runtime-ktx](https://maven.google.com/web/index.html#androidx.work:work-runtime-ktx) | 2.12.0 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
 | [com.google.zxing:core](https://central.sonatype.com/artifact/com.google.zxing/core) | 3.5.4 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
