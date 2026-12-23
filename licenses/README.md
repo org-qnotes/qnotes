@@ -565,7 +565,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [netlink-packet-route](https://github.com/rust-netlink/netlink-packet-route) | 0.33.0 | MIT | [1](text/license-mit-d1a664187bf6.txt) |
 | [netlink-proto](https://github.com/rust-netlink/netlink-proto) | 0.13.0 | MIT | [1](text/license-mit-964a53330f9c.txt) |
 | [netlink-sys](https://github.com/rust-netlink/netlink-sys) | 0.9.0 | MIT | [1](text/license-mit-964a53330f9c.txt) |
-| [netwatch](https://github.com/n0-computer/net-tools) | 0.20.3 | MIT OR Apache-2.0 | [1](text/spdx-MIT.txt), [2](text/spdx-Apache-2.0.txt) |
+| [netwatch](https://github.com/n0-computer/net-tools) | 0.20.3 | MIT OR Apache-2.0 | [1](text/license-apache-7d32c01e2f07.txt), [2](text/license-mit-33616ec4c88b.txt) |
 | [new_debug_unreachable](https://github.com/mbrubeck/rust-debug-unreachable) | 1.0.6 | MIT | [1](text/license-mit-f7715d38a3fa.txt) |
 | [nix](https://github.com/nix-rust/nix) | 0.32.0 | MIT | [1](text/license-66e3ee1fa7f9.txt) |
 | [no_std_io2](https://github.com/wcampbell0x2a/no-std-io2) | 0.9.4 | Apache-2.0 OR MIT | [1](text/license-apache-a8ad31b1c3f4.txt), [2](text/license-mit-f21c3bfdc477.txt) |
