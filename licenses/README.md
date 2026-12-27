@@ -7,7 +7,7 @@ none. Identical texts are stored once in [`text/`](text/).
 
 This list is generated from the release sources by `scripts/release/third-party-licenses.py`.
 
-- [Rust crates](#rust-crates) — 1197 components
+- [Rust crates](#rust-crates) — 1196 components
 - [Web packages](#web-packages) — 72 components
 - [Android libraries](#android-libraries) — 30 components
 - [Geographic data](#geographic-data) — 3 components
@@ -715,7 +715,6 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [pulldown-cmark](https://github.com/raphlinus/pulldown-cmark) | 0.13.6 | MIT | [1](text/license-c4f10f55904b.txt) |
 | [pxfm](https://github.com/awxkee/pxfm) | 0.2.2 | BSD-3-Clause OR Apache-2.0 | [1](text/license-apache-eefdaaf8f4ef.txt), [2](text/license-4b6c5ac5c550.txt) |
 | [qoi](https://github.com/aldanor/qoi-rust) | 0.4.1 | MIT/Apache-2.0 | [1](text/license-apache-af975c9737b3.txt), [2](text/license-mit-45adbcb6d50e.txt) |
-| [qrcode](https://github.com/kennytm/qrcode-rust) | 0.14.1 | MIT OR Apache-2.0 | [1](text/license-apache-50e6751797c5.txt), [2](text/license-mit-3c33ed359e50.txt) |
 | [qrcode](https://github.com/kennytm/qrcode-rust) | 0.15.0 | MIT OR Apache-2.0 | [1](text/license-apache-50e6751797c5.txt), [2](text/license-mit-3c33ed359e50.txt) |
 | [quick-error](http://github.com/tailhook/quick-error) | 1.2.3 | MIT/Apache-2.0 | [1](text/license-apache-a8ad31b1c3f4.txt), [2](text/license-mit-058f01fe1816.txt) |
 | [quick-error](http://github.com/tailhook/quick-error) | 2.0.1 | MIT/Apache-2.0 | [1](text/license-apache-a8ad31b1c3f4.txt), [2](text/license-mit-058f01fe1816.txt) |
