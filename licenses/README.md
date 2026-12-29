@@ -7,7 +7,7 @@ none. Identical texts are stored once in [`text/`](text/).
 
 This list is generated from the release sources by `scripts/release/third-party-licenses.py`.
 
-- [Rust crates](#rust-crates) — 1196 components
+- [Rust crates](#rust-crates) — 1197 components
 - [Web packages](#web-packages) — 72 components
 - [Android libraries](#android-libraries) — 30 components
 - [Geographic data](#geographic-data) — 3 components
@@ -272,7 +272,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [fdeflate](https://github.com/image-rs/fdeflate) | 0.3.7 | MIT OR Apache-2.0 | [1](text/license-apache-bb28c48e3e07.txt), [2](text/license-mit-c77a4cf9da72.txt) |
 | [fearless_simd](https://github.com/linebender/fearless_simd) | 1.3.0 | Apache-2.0 OR MIT | [1](text/license-apache-bb28c48e3e07.txt), [2](text/license-mit-23c23145f6ea.txt) |
 | [fiat-crypto](https://github.com/mit-plv/fiat-crypto) | 0.3.0 | MIT OR Apache-2.0 OR BSD-1-Clause | [1](text/copyright-6c935d087a29.txt), [2](text/license-apache-9eacbcb81be6.txt), [3](text/license-bsd-1-0c1240e29b4a.txt), [4](text/license-mit-0034712d5e97.txt) |
-| [field-offset](https://github.com/Diggsey/rust-field-offset) | 0.3.7 | MIT OR Apache-2.0 | [1](text/license-apache-bb28c48e3e07.txt), [2](text/license-mit-9dd44491b4cf.txt) |
+| [field-offset](https://github.com/Diggsey/rust-field-offset) | 0.3.8 | MIT OR Apache-2.0 | [1](text/license-apache-bb28c48e3e07.txt), [2](text/license-mit-9dd44491b4cf.txt) |
 | [filedescriptor](https://github.com/wezterm/wezterm) | 0.8.3 | MIT | [1](text/license-191c46fcf520.txt) |
 | [filtra](https://github.com/LaurenzV/filtra) | 0.1.1 | Apache-2.0 OR MIT | [1](text/license-apache-bb28c48e3e07.txt), [2](text/license-mit-0a5015477f04.txt) |
 | [filtra_core](https://github.com/LaurenzV/filtra) | 0.1.1 | Apache-2.0 OR MIT | [1](text/license-apache-bb28c48e3e07.txt), [2](text/license-mit-0a5015477f04.txt) |
@@ -1172,12 +1172,12 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [yeslogic-fontconfig-sys](https://github.com/yeslogic/fontconfig-rs) | 6.0.2 | MIT | [1](text/license-1946ace4922e.txt) |
 | [yoke](https://github.com/unicode-org/icu4x) | 0.8.4 | Unicode-3.0 | [1](text/license-f367c1b8e1aa.txt) |
 | [yoke-derive](https://github.com/unicode-org/icu4x) | 0.8.4 | Unicode-3.0 | [1](text/license-f367c1b8e1aa.txt) |
-| [zbus](https://github.com/z-galaxy/zbus/) | 5.19.0 | MIT | [1](text/license-260e4ff3fc49.txt) |
-| [zbus](https://github.com/z-galaxy/zbus/) | 6.7.0 | MIT | [1](text/license-260e4ff3fc49.txt) |
+| [zbus](https://github.com/z-galaxy/zbus/) | 5.19.1 | MIT | [1](text/license-260e4ff3fc49.txt) |
+| [zbus](https://github.com/z-galaxy/zbus/) | 6.9.0 | MIT | [1](text/license-260e4ff3fc49.txt) |
 | [zbus-lockstep](https://github.com/luukvanderduim/zbus-lockstep) | 0.5.2 | MIT | [1](text/license-mit-23f18e03dc49.txt) |
 | [zbus-lockstep-macros](https://github.com/luukvanderduim/zbus-lockstep) | 0.5.2 | MIT | [1](text/license-mit-23f18e03dc49.txt) |
-| [zbus_macros](https://github.com/z-galaxy/zbus/) | 5.19.0 | MIT | [1](text/license-260e4ff3fc49.txt) |
-| [zbus_macros](https://github.com/z-galaxy/zbus/) | 6.7.0 | MIT | [1](text/license-260e4ff3fc49.txt) |
+| [zbus_macros](https://github.com/z-galaxy/zbus/) | 5.19.1 | MIT | [1](text/license-260e4ff3fc49.txt) |
+| [zbus_macros](https://github.com/z-galaxy/zbus/) | 6.9.0 | MIT | [1](text/license-260e4ff3fc49.txt) |
 | [zbus_names](https://github.com/z-galaxy/zbus/) | 4.3.5 | MIT | [1](text/license-260e4ff3fc49.txt) |
 | [zbus_utils](https://github.com/z-galaxy/zbus/) | 6.2.0 | MIT | [1](text/license-260e4ff3fc49.txt) |
 | [zbus_xml](https://github.com/z-galaxy/zbus/) | 5.2.1 | MIT | [1](text/license-260e4ff3fc49.txt) |
@@ -1205,6 +1205,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [zlib-rs](https://github.com/trifectatechfoundation/zlib-rs) | 0.6.10 | Zlib | [1](text/license-ae078f5c300d.txt) |
 | [zmij](https://github.com/dtolnay/zmij) | 1.0.23 | MIT | [1](text/license-mit-23f18e03dc49.txt) |
 | [zocket](https://github.com/z-galaxy/zocket) | 0.2.1 | MIT | [1](text/license-b4c00db7dba8.txt) |
+| [zoter](https://github.com/z-galaxy/zoter) | 0.3.0 | MIT | [1](text/license-a76d10f66235.txt) |
 | [zruntime](https://github.com/z-galaxy/zruntime) | 0.2.5 | MIT | [1](text/license-ec2e030f7cd7.txt) |
 | [zune-core](https://github.com/etemesi254/zune-image) | 0.5.5 | MIT OR Apache-2.0 OR Zlib | [1](text/license-apache-50e6751797c5.txt), [2](text/license-mit-d30047bca3b5.txt), [3](text/license-zlib-d201d14804d3.txt) |
 | [zune-heic](https://github.com/etemesi254/zune-image/tree/dev/crates/zune-heic) | 0.5.1 | MIT OR Apache-2.0 OR Zlib | [1](text/license-apache-50e6751797c5.txt), [2](text/license-mit-d30047bca3b5.txt), [3](text/license-zlib-d201d14804d3.txt) |
