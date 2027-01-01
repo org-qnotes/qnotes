@@ -7,7 +7,7 @@ none. Identical texts are stored once in [`text/`](text/).
 
 This list is generated from the release sources by `scripts/release/third-party-licenses.py`.
 
-- [Rust crates](#rust-crates) — 1198 components
+- [Rust crates](#rust-crates) — 1196 components
 - [Web packages](#web-packages) — 72 components
 - [Android libraries](#android-libraries) — 30 components
 - [Geographic data](#geographic-data) — 3 components
@@ -577,7 +577,6 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [noq-proto](https://github.com/n0-computer/noq) | 1.7.0 | MIT OR Apache-2.0 | [1](text/license-apache-560c32be70d4.txt), [2](text/license-mit-9e654cd17a17.txt) |
 | [noq-udp](https://github.com/n0-computer/noq) | 1.7.0 | MIT OR Apache-2.0 | [1](text/license-apache-560c32be70d4.txt), [2](text/license-mit-9e654cd17a17.txt) |
 | [normpath](https://github.com/dylni/normpath) | 1.5.2 | MIT OR Apache-2.0 | [1](text/copyright-5efa35ce336a.txt), [2](text/license-apache-bb28c48e3e07.txt), [3](text/license-mit-e021c8dfcb52.txt), [4](text/license-third-party-6caa651183dd.txt) |
-| [notify](https://github.com/notify-rs/notify.git) | 8.2.1 | CC0-1.0 | [1](text/license-cc0-29f359024dac.txt) |
 | [notify](https://github.com/notify-rs/notify.git) | 9.0.0 | CC0-1.0 | [1](text/license-cc0-29f359024dac.txt) |
 | [notify-rust](https://github.com/hoodie/notify-rust) | 4.19.0 | MIT OR Apache-2.0 | [1](text/license-apache-a8ad31b1c3f4.txt), [2](text/license-mit-d848c165548b.txt) |
 | [notify-types](https://github.com/notify-rs/notify.git) | 2.3.1 | MIT OR Apache-2.0 | [1](text/license-apache-7ebd41b9bcb7.txt), [2](text/license-mit-b63e167d61ce.txt) |
@@ -927,7 +926,7 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [tinystr](https://github.com/unicode-org/icu4x) | 0.8.5 | Unicode-3.0 | [1](text/license-f367c1b8e1aa.txt) |
 | [tinytemplate](https://github.com/bheisler/TinyTemplate) | 1.2.1 | Apache-2.0 OR MIT | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-b6d10b8851a3.txt) |
 | [tinyvec](https://github.com/Lokathor/tinyvec) | 1.13.3 | Zlib OR Apache-2.0 OR MIT | [1](text/license-apache-50e6751797c5.txt), [2](text/license-mit-fd80a26fbb3f.txt), [3](text/license-zlib-84b34dd7608f.txt) |
-| [tokio](https://github.com/tokio-rs/tokio) | 1.54.2 | MIT | [1](text/license-253cd04c6714.txt) |
+| [tokio](https://github.com/tokio-rs/tokio) | 1.55.1 | MIT | [1](text/license-253cd04c6714.txt) |
 | [tokio-macros](https://github.com/tokio-rs/tokio) | 2.7.2 | MIT | [1](text/license-0b83dc40cba8.txt) |
 | [tokio-rustls](https://github.com/rustls/tokio-rustls) | 0.26.6 | MIT OR Apache-2.0 | [1](text/license-apache-aacc68583a2e.txt), [2](text/license-mit-e20fa2b8e0a2.txt) |
 | [tokio-rustls-acme](https://github.com/n0-computer/tokio-rustls-acme) | 0.11.0 | Apache-2.0 OR MIT | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-23f18e03dc49.txt) |
@@ -1172,14 +1171,14 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [yeslogic-fontconfig-sys](https://github.com/yeslogic/fontconfig-rs) | 6.0.2 | MIT | [1](text/license-1946ace4922e.txt) |
 | [yoke](https://github.com/unicode-org/icu4x) | 0.8.4 | Unicode-3.0 | [1](text/license-f367c1b8e1aa.txt) |
 | [yoke-derive](https://github.com/unicode-org/icu4x) | 0.8.4 | Unicode-3.0 | [1](text/license-f367c1b8e1aa.txt) |
-| [zbus](https://github.com/z-galaxy/zbus/) | 5.19.2 | MIT | [1](text/license-260e4ff3fc49.txt) |
-| [zbus](https://github.com/z-galaxy/zbus/) | 6.10.0 | MIT | [1](text/license-260e4ff3fc49.txt) |
+| [zbus](https://github.com/z-galaxy/zbus/) | 5.19.3 | MIT | [1](text/license-260e4ff3fc49.txt) |
+| [zbus](https://github.com/z-galaxy/zbus/) | 6.12.0 | MIT | [1](text/license-260e4ff3fc49.txt) |
 | [zbus-lockstep](https://github.com/luukvanderduim/zbus-lockstep) | 0.5.2 | MIT | [1](text/license-mit-23f18e03dc49.txt) |
 | [zbus-lockstep-macros](https://github.com/luukvanderduim/zbus-lockstep) | 0.5.2 | MIT | [1](text/license-mit-23f18e03dc49.txt) |
-| [zbus_macros](https://github.com/z-galaxy/zbus/) | 5.19.2 | MIT | [1](text/license-260e4ff3fc49.txt) |
-| [zbus_macros](https://github.com/z-galaxy/zbus/) | 6.10.0 | MIT | [1](text/license-260e4ff3fc49.txt) |
+| [zbus_macros](https://github.com/z-galaxy/zbus/) | 5.19.3 | MIT | [1](text/license-260e4ff3fc49.txt) |
+| [zbus_macros](https://github.com/z-galaxy/zbus/) | 6.12.0 | MIT | [1](text/license-260e4ff3fc49.txt) |
 | [zbus_names](https://github.com/z-galaxy/zbus/) | 4.3.5 | MIT | [1](text/license-260e4ff3fc49.txt) |
-| [zbus_utils](https://github.com/z-galaxy/zbus/) | 6.2.2 | MIT | [1](text/license-260e4ff3fc49.txt) |
+| [zbus_utils](https://github.com/z-galaxy/zbus/) | 6.3.0 | MIT | [1](text/license-260e4ff3fc49.txt) |
 | [zbus_xml](https://github.com/z-galaxy/zbus/) | 5.2.1 | MIT | [1](text/license-260e4ff3fc49.txt) |
 | [zcheapstr](https://github.com/z-galaxy/zcheapstr/) | 1.4.0 | MIT | [1](text/license-59871bb1612f.txt) |
 | [zed-font-kit](https://github.com/servo/font-kit) | 0.14.1-zed | MIT OR Apache-2.0 | [1](text/license-apache-143368af9701.txt), [2](text/license-mit-23f18e03dc49.txt) |
@@ -1199,18 +1198,17 @@ Compiled into the desktop apps, the command-line tool, the mobile cores and the 
 | [zerotrie](https://github.com/unicode-org/icu4x) | 0.2.5 | Unicode-3.0 | [1](text/license-f367c1b8e1aa.txt) |
 | [zerovec](https://github.com/unicode-org/icu4x) | 0.11.9 | Unicode-3.0 | [1](text/license-f367c1b8e1aa.txt) |
 | [zerovec-derive](https://github.com/unicode-org/icu4x) | 0.11.7 | Unicode-3.0 | [1](text/license-f367c1b8e1aa.txt) |
-| [zgvariant](https://github.com/z-galaxy/zgvariant/) | 2.0.0 | MIT | [1](text/license-8ff2b8d1240c.txt) |
-| [zgvariant_derive](https://github.com/z-galaxy/zgvariant/) | 2.0.0 | MIT | [1](text/license-8ff2b8d1240c.txt) |
+| [zgvariant](https://github.com/z-galaxy/zgvariant/) | 2.1.0 | MIT | [1](text/license-8ff2b8d1240c.txt) |
+| [zgvariant_derive](https://github.com/z-galaxy/zgvariant/) | 2.1.0 | MIT | [1](text/license-8ff2b8d1240c.txt) |
 | [zip](https://github.com/zip-rs/zip2) | 9.10.0 | MIT | [1](text/license-58545fed1565.txt) |
 | [zlib-rs](https://github.com/trifectatechfoundation/zlib-rs) | 0.6.10 | Zlib | [1](text/license-ae078f5c300d.txt) |
 | [zmij](https://github.com/dtolnay/zmij) | 1.0.23 | MIT | [1](text/license-mit-23f18e03dc49.txt) |
-| [zocket](https://github.com/z-galaxy/zocket) | 0.2.1 | MIT | [1](text/license-b4c00db7dba8.txt) |
 | [zocket](https://github.com/z-galaxy/zocket) | 0.3.0 | MIT | [1](text/license-b4c00db7dba8.txt) |
-| [zoter](https://github.com/z-galaxy/zoter) | 0.3.0 | MIT | [1](text/license-a76d10f66235.txt) |
+| [zoter](https://github.com/z-galaxy/zoter) | 0.3.1 | MIT | [1](text/license-a76d10f66235.txt) |
 | [zruntime](https://github.com/z-galaxy/zruntime) | 0.3.1 | MIT | [1](text/license-37b53ea2c31e.txt) |
-| [zune-core](https://github.com/etemesi254/zune-image) | 0.5.5 | MIT OR Apache-2.0 OR Zlib | [1](text/license-apache-50e6751797c5.txt), [2](text/license-mit-d30047bca3b5.txt), [3](text/license-zlib-d201d14804d3.txt) |
-| [zune-heic](https://github.com/etemesi254/zune-image/tree/dev/crates/zune-heic) | 0.5.1 | MIT OR Apache-2.0 OR Zlib | [1](text/license-apache-50e6751797c5.txt), [2](text/license-mit-d30047bca3b5.txt), [3](text/license-zlib-d201d14804d3.txt) |
-| [zune-inflate](https://github.com/etemesi254/zune-image/tree/dev/crates/zune-inflate) | 0.2.55 | MIT OR Apache-2.0 OR Zlib | [1](text/license-apache-50e6751797c5.txt), [2](text/license-mit-d30047bca3b5.txt), [3](text/license-zlib-d201d14804d3.txt) |
+| [zune-core](https://github.com/etemesi254/zune-image) | 0.5.6 | MIT OR Apache-2.0 OR Zlib | [1](text/license-apache-50e6751797c5.txt), [2](text/license-mit-d30047bca3b5.txt), [3](text/license-zlib-d201d14804d3.txt) |
+| [zune-heic](https://github.com/etemesi254/zune-image/tree/dev/crates/zune-heic) | 0.5.3 | MIT OR Apache-2.0 OR Zlib | [1](text/license-apache-50e6751797c5.txt), [2](text/license-mit-d30047bca3b5.txt), [3](text/license-zlib-d201d14804d3.txt) |
+| [zune-inflate](https://github.com/etemesi254/zune-image/tree/dev/crates/zune-inflate) | 0.2.56 | MIT OR Apache-2.0 OR Zlib | [1](text/license-apache-50e6751797c5.txt), [2](text/license-mit-d30047bca3b5.txt), [3](text/license-zlib-d201d14804d3.txt) |
 | [zune-isobmff](https://github.com/etemesi254/zune-image/tree/dev/crates/zune-isobmff) | 0.5.0 | MIT OR Apache-2.0 OR Zlib | [1](text/license-apache-50e6751797c5.txt), [2](text/license-mit-d30047bca3b5.txt), [3](text/license-zlib-d201d14804d3.txt) |
 | [zune-jpeg](https://github.com/etemesi254/zune-image/tree/dev/crates/zune-jpeg) | 0.5.17 | MIT OR Apache-2.0 OR Zlib | [1](text/license-apache-50e6751797c5.txt), [2](text/license-mit-d30047bca3b5.txt), [3](text/license-zlib-d201d14804d3.txt) |
 | [zvariant](https://github.com/z-galaxy/zbus/) | 5.15.2 | MIT | [1](text/license-260e4ff3fc49.txt) |
@@ -1279,12 +1277,12 @@ Bundled into the web client and the editor used inside the apps.
 | [argparse](https://github.com/nodeca/argparse) | 3.0.5 | PSF-2.0 | [1](text/license-ab745c5061d1.txt) |
 | [commander](https://github.com/tj/commander.js) | 15.1.0 | MIT | [1](text/license-04512a63dce4.txt) |
 | [crelt](https://code.haverbeke.berlin/marijn/crelt) | 1.0.7 | MIT | [1](text/license-23852ebf6aef.txt) |
-| [dompurify](https://github.com/cure53/DOMPurify) | 3.5.1 | (MPL-2.0 OR Apache-2.0) | [1](text/license-50e6751797c5.txt), [2](text/license-mpl-1f256ecad192.txt) |
+| [dompurify](https://github.com/cure53/DOMPurify) | 3.5.2 | (MPL-2.0 OR Apache-2.0) | [1](text/license-50e6751797c5.txt), [2](text/license-mpl-1f256ecad192.txt) |
 | [entities](https://github.com/fb55/entities) | 8.1.0 | BSD-2-Clause | [1](text/license-cb992345949c.txt) |
 | [highlight.js](https://github.com/highlightjs/highlight.js) | 11.13.0 | BSD-3-Clause | [1](text/license-6c081431591d.txt) |
-| [katex](https://github.com/KaTeX/KaTeX) | 0.19.1 | MIT | [1](text/license-766ccc1f306c.txt) |
+| [katex](https://github.com/KaTeX/KaTeX) | 0.19.4 | MIT | [1](text/license-766ccc1f306c.txt) |
 | [linkify-it](https://github.com/markdown-it/linkify-it) | 6.1.2 | MIT | [1](text/license-95e3f7f0e81e.txt) |
-| [lucide-react](https://github.com/lucide-icons/lucide) | 1.94.0 | ISC | [1](text/license-b495047bd93a.txt) |
+| [lucide-react](https://github.com/lucide-icons/lucide) | 1.96.0 | ISC | [1](text/license-b495047bd93a.txt) |
 | [markdown-it](https://github.com/markdown-it/markdown-it) | 15.1.1 | MIT | [1](text/license-792c48c5a849.txt) |
 | [mdurl](https://github.com/markdown-it/mdurl) | 2.1.0 | MIT | [1](text/license-6b6a356c4337.txt) |
 | [punycode.js](https://github.com/mathiasbynens/punycode.js) | 2.3.1 | MIT | [1](text/license-mit-483acb265f18.txt) |
@@ -1318,7 +1316,7 @@ Packaged into the Android app.
 | [androidx.core:core-splashscreen](https://maven.google.com/web/index.html#androidx.core:core-splashscreen) | 1.2.0 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
 | [androidx.datastore:datastore-preferences](https://maven.google.com/web/index.html#androidx.datastore:datastore-preferences) | 1.3.0 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
 | [androidx.exifinterface:exifinterface](https://maven.google.com/web/index.html#androidx.exifinterface:exifinterface) | 1.4.2 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
-| [androidx.fragment:fragment](https://maven.google.com/web/index.html#androidx.fragment:fragment) | 1.6.2 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
+| [androidx.fragment:fragment](https://maven.google.com/web/index.html#androidx.fragment:fragment) | 1.9.2 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
 | [androidx.lifecycle:lifecycle-process](https://maven.google.com/web/index.html#androidx.lifecycle:lifecycle-process) | 2.11.1 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
 | [androidx.lifecycle:lifecycle-runtime-compose](https://maven.google.com/web/index.html#androidx.lifecycle:lifecycle-runtime-compose) | 2.11.1 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
 | [androidx.lifecycle:lifecycle-service](https://maven.google.com/web/index.html#androidx.lifecycle:lifecycle-service) | 2.11.1 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
@@ -1327,7 +1325,7 @@ Packaged into the Android app.
 | [androidx.media3:media3-ui](https://maven.google.com/web/index.html#androidx.media3:media3-ui) | 1.11.1 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
 | [androidx.webkit:webkit](https://maven.google.com/web/index.html#androidx.webkit:webkit) | 1.18.0 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
 | [androidx.work:work-runtime-ktx](https://maven.google.com/web/index.html#androidx.work:work-runtime-ktx) | 2.12.0 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
-| [com.google.zxing:core](https://central.sonatype.com/artifact/com.google.zxing/core) | 3.5.4 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
+| [com.google.zxing:core](https://central.sonatype.com/artifact/com.google.zxing/core) | 3.6.0 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
 | [com.squareup.okhttp3:okhttp](https://central.sonatype.com/artifact/com.squareup.okhttp3/okhttp) | 5.5.1 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
 | [net.java.dev.jna:jna](https://central.sonatype.com/artifact/net.java.dev.jna/jna) | 5.19.1 | Apache-2.0 OR LGPL-2.1-or-later | [1](text/spdx-Apache-2.0.txt) |
 | [org.jetbrains.kotlinx:kotlinx-coroutines-android](https://central.sonatype.com/artifact/org.jetbrains.kotlinx/kotlinx-coroutines-android) | 1.11.0 | Apache-2.0 | [1](text/spdx-Apache-2.0.txt) |
